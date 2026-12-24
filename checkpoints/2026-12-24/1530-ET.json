@@ -1,0 +1,89 @@
+{
+  "run_id": "2026-12-24-1530-ET",
+  "utc": "2026-12-24T20:32:57Z",
+  "eastern": "2026-12-24T15:32:57-05:00",
+  "model": "uniform-independent-v1",
+  "sources": [
+    "https://www.valottery.com/lotteryonline",
+    "https://www.valottery.com/data/draw-games/pick3",
+    "https://www.valottery.com/?device=Default&item=%2Fdata&layout=%7B00000000-0000-0000-0000-000000000000%7D"
+  ],
+  "predraw_commit": "602f21ab46ea69aa13e576215fbaf400421e367a",
+  "commit_time": "2026-12-24T16:45:07Z",
+  "draw_time": "2026-12-24T18:59:00Z",
+  "rows": [
+    {
+      "selection": "228",
+      "control": "540",
+      "result": "568",
+      "primary_score": {
+        "exact": false,
+        "unordered_only": false,
+        "overlap": 1,
+        "chance_exact": 0.001,
+        "chance_unordered_only": 0.002,
+        "chance_any_overlap": 0.488,
+        "expected_overlap": 0.57
+      },
+      "control_score": {
+        "exact": false,
+        "unordered_only": false,
+        "overlap": 1,
+        "chance_exact": 0.001,
+        "chance_unordered_only": 0.005,
+        "chance_any_overlap": 0.657,
+        "expected_overlap": 0.813
+      }
+    },
+    {
+      "selection": "4018",
+      "control": "7245",
+      "result": "9352",
+      "primary_score": {
+        "exact": false,
+        "unordered_only": false,
+        "overlap": 0,
+        "chance_exact": 0.0001,
+        "chance_unordered_only": 0.0023,
+        "chance_any_overlap": 0.8704,
+        "expected_overlap": 1.3756
+      },
+      "control_score": {
+        "exact": false,
+        "unordered_only": false,
+        "overlap": 2,
+        "chance_exact": 0.0001,
+        "chance_unordered_only": 0.0023,
+        "chance_any_overlap": 0.8704,
+        "expected_overlap": 1.3756
+      }
+    }
+  ],
+  "fireballs": [
+    4,
+    5
+  ],
+  "excluded_duplicate_commit": "1e3cb1ed4fb3c24605f3bcc122de8abe027a17f5",
+  "reason": "earliest commit and chat-disclosed set selected; later duplicate preserved but excluded for all sessions",
+  "tests": [
+    "official results lookup",
+    "commit diff and timestamp verification",
+    "exhaustive conditional chance enumeration"
+  ],
+  "cumulative_open": {
+    "draws": 2,
+    "primary_exact": 0,
+    "primary_unordered_only": 0,
+    "primary_overlap": 1,
+    "control_exact": 0,
+    "control_unordered_only": 0,
+    "control_overlap": 1
+  },
+  "legacy_cumulative": "not reconstructed",
+  "blockers": [
+    "original model and locked historical dataset unavailable",
+    "night results pending"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
