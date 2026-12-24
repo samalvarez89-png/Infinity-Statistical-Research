@@ -1,0 +1,30 @@
+{
+  "run_id": "2026-12-24-1130-ET",
+  "utc": "2026-12-24T16:34:57Z",
+  "eastern": "2026-12-24T11:34:57-05:00",
+  "version": "none executed",
+  "sources": [
+    "https://www.valottery.com/en",
+    "https://www.valottery.com/data/draw-games/pick4"
+  ],
+  "prior_results": {
+    "date": "2026-12-23",
+    "pick3_day": "013",
+    "pick3_night": "372",
+    "pick4_day": "7683",
+    "pick4_night": "2590"
+  },
+  "tests": [
+    "official schedule and prior results lookup"
+  ],
+  "eligible_new": 0,
+  "scored_new": 0,
+  "cumulative": "not reconstructed; unchanged",
+  "blockers": [
+    "No verified confidential cross-run storage or secret",
+    "Original algorithm not recovered",
+    "No locked historical dataset verified"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
