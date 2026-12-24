@@ -1,0 +1,36 @@
+{
+  "run_id": "2026-12-24-open-164501Z",
+  "generated_utc": "2026-12-24T16:45:01.806352Z",
+  "generated_eastern": "2026-12-24T11:45:01.806352-05:00",
+  "model": "uniform-independent-v1",
+  "method": "Python secrets.randbelow(10) independently for each digit, including controls; no historical training; baseline only",
+  "selections": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "228",
+      "control": "540"
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "281",
+      "control": "319"
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "4018",
+      "control": "7245"
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "6840",
+      "control": "7256"
+    }
+  ],
+  "spending": 0,
+  "wagering": 0,
+  "limitations": "Original model unavailable; no predictive advantage claimed. Draw timing based on previously reported schedule; verify official timing before scoring. Open protocol authorized."
+}
