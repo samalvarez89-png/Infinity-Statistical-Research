@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "time_et": "2026-12-24T11:45:03-05:00",
+  "time_utc": "2026-12-24T16:45:03Z",
+  "run_id": "ISR-20261224-114503",
+  "model": "uniform-random-baseline-v1",
+  "provenance": "Python secrets.randbelow; independent uniform selections and controls; original algorithm unavailable",
+  "rows": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "249",
+      "control": "221"
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "909",
+      "control": "846"
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "3464",
+      "control": "1136"
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "1951",
+      "control": "6450"
+    }
+  ],
+  "spending": 0,
+  "wagering": 0,
+  "tests": "generation only; no scoring yet"
+}
