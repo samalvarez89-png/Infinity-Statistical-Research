@@ -1,0 +1,112 @@
+{
+  "run_id": "ISR-20261225-1530",
+  "utc": "2026-12-25T20:32:23Z",
+  "eastern": "2026-12-25T15:32:23-05:00",
+  "model": "uniform-independent-v1",
+  "predraw_commit": "f6217de045462046c781ad43af087fd891ae678a",
+  "predraw_commit_utc": "2026-12-25T16:29:53Z",
+  "sources": [
+    "https://www.valottery.com/checkmynumbers",
+    "https://www.valottery.com/checkmynumbers?scrollto=pick3%2F1000",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "tests": [
+    "morning checkpoint and commit retrieval",
+    "afternoon path absence check",
+    "official results verification",
+    "exhaustive conditional chance enumeration"
+  ],
+  "scored": [
+    {
+      "selection": "967",
+      "control": "633",
+      "result": "003",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "overlap_distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ]
+        }
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "overlap_distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ]
+        }
+      }
+    },
+    {
+      "selection": "3641",
+      "control": "8605",
+      "result": "2616",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 2,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "overlap_distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ]
+        }
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "overlap_distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ]
+        }
+      }
+    }
+  ],
+  "cumulative_open": {
+    "draws": 6,
+    "total_digits": 21,
+    "primary_overlap": 7,
+    "control_overlap": 7,
+    "primary_exact": 0,
+    "control_exact": 0,
+    "primary_unordered_only": 0,
+    "control_unordered_only": 0
+  },
+  "missing": [
+    "night results not yet drawn",
+    "legacy cumulative not reconstructed"
+  ],
+  "blockers": [
+    "original algorithm and locked historical dataset unavailable per morning checkpoint; retrospective testing not executed"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
