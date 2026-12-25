@@ -1,0 +1,47 @@
+{
+  "run_id": "2026-12-24-2330-ET",
+  "utc": "2026-12-25T04:33:46Z",
+  "eastern": "2026-12-24T23:33:46-05:00",
+  "model": "uniform-independent-v1",
+  "sources": [
+    "https://www.valottery.com/data/draw-games/pick3",
+    "https://www.valottery.com/data/draw-games/pick4?scrollto=pastnumbers",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "tests": [
+    "official results search twice",
+    "predraw and afternoon checkpoint readback",
+    "recompute daytime aggregate from saved rows"
+  ],
+  "pending": [
+    {
+      "game": 3,
+      "selection": "281",
+      "control": "319"
+    },
+    {
+      "game": 4,
+      "selection": "6840",
+      "control": "7256"
+    }
+  ],
+  "new_scored": 0,
+  "cumulative_open": {
+    "draws": 2,
+    "primary_exact": 0,
+    "primary_unordered_only": 0,
+    "primary_overlap": 1,
+    "control_exact": 0,
+    "control_unordered_only": 0,
+    "control_overlap": 3,
+    "total_digits": 7
+  },
+  "correction": "Afternoon checkpoint cumulative control overlap field says 1, but its rows sum to 3. Preserve original and correct aggregate here.",
+  "blockers": [
+    "December 24 night results absent in retrieved sources; retry next run",
+    "original algorithm and locked historical dataset unavailable; no retrospective test"
+  ],
+  "legacy_cumulative": "not reconstructed",
+  "spending": 0,
+  "wagering": 0
+}
