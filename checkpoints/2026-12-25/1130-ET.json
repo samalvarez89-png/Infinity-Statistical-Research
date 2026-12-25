@@ -1,0 +1,190 @@
+{
+  "run_id": "ISR-20261225-1130",
+  "utc": "2026-12-25T16:29:53Z",
+  "eastern": "2026-12-25T11:29:53-05:00",
+  "timestamp_basis": "verified predraw commit time",
+  "model": "uniform-independent-v1",
+  "sources": [
+    "https://www.valottery.com/en",
+    "https://www.valottery.com/checkmynumbers?scrollto=pick3%2F1000"
+  ],
+  "predraw_commit": "f6217de045462046c781ad43af087fd891ae678a",
+  "prior_commit": "602f21ab46ea69aa13e576215fbaf400421e367a",
+  "tests": [
+    "prior commit and checkpoint retrieval",
+    "official results verification",
+    "multiset scoring and exhaustive conditional chance enumeration",
+    "new predraw write/readback and commit timing"
+  ],
+  "new_scored": 2,
+  "scored": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "228",
+      "control": "540",
+      "result": "568",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1
+      },
+      "primary_chance": {
+        "exact": 0.001,
+        "unordered_only": 0.002,
+        "overlap_distribution": [
+          0.512,
+          0.409,
+          0.076,
+          0.003
+        ]
+      },
+      "control_chance": {
+        "exact": 0.001,
+        "unordered_only": 0.005,
+        "overlap_distribution": [
+          0.343,
+          0.507,
+          0.144,
+          0.006
+        ]
+      }
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "281",
+      "control": "319",
+      "result": "798",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1
+      },
+      "primary_chance": {
+        "exact": 0.001,
+        "unordered_only": 0.005,
+        "overlap_distribution": [
+          0.343,
+          0.507,
+          0.144,
+          0.006
+        ]
+      },
+      "control_chance": {
+        "exact": 0.001,
+        "unordered_only": 0.005,
+        "overlap_distribution": [
+          0.343,
+          0.507,
+          0.144,
+          0.006
+        ]
+      }
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "4018",
+      "control": "7245",
+      "result": "9352",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 0
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 2
+      },
+      "primary_chance": {
+        "exact": 0.0001,
+        "unordered_only": 0.0023,
+        "overlap_distribution": [
+          0.1296,
+          0.442,
+          0.354,
+          0.072,
+          0.0024
+        ]
+      },
+      "control_chance": {
+        "exact": 0.0001,
+        "unordered_only": 0.0023,
+        "overlap_distribution": [
+          0.1296,
+          0.442,
+          0.354,
+          0.072,
+          0.0024
+        ]
+      }
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "6840",
+      "control": "7256",
+      "result": "0640",
+      "primary": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 3
+      },
+      "control_score": {
+        "exact": 0,
+        "unordered_only": 0,
+        "overlap": 1
+      },
+      "primary_chance": {
+        "exact": 0.0001,
+        "unordered_only": 0.0023,
+        "overlap_distribution": [
+          0.1296,
+          0.442,
+          0.354,
+          0.072,
+          0.0024
+        ]
+      },
+      "control_chance": {
+        "exact": 0.0001,
+        "unordered_only": 0.0023,
+        "overlap_distribution": [
+          0.1296,
+          0.442,
+          0.354,
+          0.072,
+          0.0024
+        ]
+      }
+    }
+  ],
+  "cumulative_open": {
+    "draws": 4,
+    "total_digits": 14,
+    "primary_overlap": 5,
+    "control_overlap": 5,
+    "primary_exact": 0,
+    "control_exact": 0,
+    "primary_unordered_only": 0,
+    "control_unordered_only": 0
+  },
+  "legacy_cumulative": "not reconstructed",
+  "blockers": [
+    "original algorithm and locked historical dataset unavailable; retrospective testing not executed"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
