@@ -1,0 +1,38 @@
+{
+  "run_id": "ISR-20261225-1130",
+  "date": "2026-12-25",
+  "run_start_utc": "2026-12-25T16:29:24Z",
+  "run_start_eastern": "2026-12-25T11:29:24-05:00",
+  "model": "uniform-independent-v1",
+  "method": "Python secrets.randbelow(10), independent digits and controls",
+  "selections": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "967",
+      "control": "633"
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "100",
+      "control": "066"
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "3641",
+      "control": "8605"
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "7464",
+      "control": "6850"
+    }
+  ],
+  "source": "https://www.valottery.com/lotteryonline/",
+  "timing": "Official page lists next Pick3 and Pick4 drawing at 1:59 PM Dec 25; use commit creation time for eligibility.",
+  "spending": 0,
+  "wagering": 0
+}
