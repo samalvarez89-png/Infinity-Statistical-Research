@@ -1,0 +1,37 @@
+{
+  "run_id": "ISR-20261225-2330",
+  "utc": "2026-12-26T04:34:47Z",
+  "eastern": "2026-12-25T23:34:47-05:00",
+  "timestamp_basis": "run start",
+  "model": "uniform-independent-v1",
+  "sources": [
+    "https://www.valottery.com/checkmynumbers",
+    "https://www.valottery.com/checkmynumbers?scrollto=pick3%2F1000",
+    "https://www.valottery.com/"
+  ],
+  "tests": [
+    "official results lookup",
+    "morning and afternoon checkpoint readback"
+  ],
+  "new_scored": 0,
+  "cumulative_open": {
+    "draws": 6,
+    "total_digits": 21,
+    "primary_overlap": 7,
+    "control_overlap": 7,
+    "primary_exact": 0,
+    "control_exact": 0,
+    "primary_unordered_only": 0,
+    "control_unordered_only": 0
+  },
+  "cumulative_basis": "carried forward from afternoon checkpoint, not independently reconstructed",
+  "missing": [
+    "December 25 nighttime Pick 3 and Pick 4 results not displayed in retrieved official pages",
+    "legacy cumulative not reconstructed"
+  ],
+  "blockers": [
+    "original algorithm and locked historical dataset not available in retrieved checkpoints; retrospective testing not executed"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
