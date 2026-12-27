@@ -1,0 +1,35 @@
+{
+  "run_id": "ISR-20261227-162527Z",
+  "run_start_utc": "2026-12-27T16:25:27Z",
+  "run_start_eastern": "2026-12-27T11:25:27-05:00",
+  "model": "uniform-independent-v1",
+  "method": "Python secrets.randbelow(10)",
+  "selections": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "430",
+      "control": "157"
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "365",
+      "control": "728"
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "3714",
+      "control": "5862"
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "9651",
+      "control": "2618"
+    }
+  ],
+  "spending": 0,
+  "wagering": 0
+}
