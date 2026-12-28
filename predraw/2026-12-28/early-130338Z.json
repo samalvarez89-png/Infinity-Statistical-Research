@@ -1,0 +1,37 @@
+{
+  "run_id": "ISR-20261228-130338Z",
+  "utc": "2026-12-28T13:03:38Z",
+  "eastern": "2026-12-28T08:03:38-05:00",
+  "model": "uniform-independent-v1",
+  "rng": "JavaScript Math.random, independent uniform integer draws",
+  "reason": "User authorized early generation; reuse at scheduled checkpoint, do not redraw",
+  "selections": [
+    {
+      "session": "day",
+      "game": 3,
+      "selection": "747",
+      "control": "857"
+    },
+    {
+      "session": "night",
+      "game": 3,
+      "selection": "457",
+      "control": "744"
+    },
+    {
+      "session": "day",
+      "game": 4,
+      "selection": "3961",
+      "control": "9998"
+    },
+    {
+      "session": "night",
+      "game": 4,
+      "selection": "1107",
+      "control": "2935"
+    }
+  ],
+  "spending": 0,
+  "wagering": 0,
+  "original_algorithm_recovered": false
+}
