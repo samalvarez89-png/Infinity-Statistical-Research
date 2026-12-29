@@ -1,0 +1,674 @@
+{
+  "run_id": "ISR-PHASEII-20261229T144722Z-16bf2fcd",
+  "utc": "2026-12-29T14:47:22.464882+00:00",
+  "eastern": "2026-12-29T09:47:22.464882-05:00",
+  "date": "2026-12-29",
+  "model": "uniform-independent-v1",
+  "challenger_model": "v004-frequency-challenger-v1",
+  "source": "User-provided Infinity_V004(3).m embedded history, not independently official-source audited; Pick3 TXT cross-check",
+  "matrix_sha256": "3f313b9abf8d2b9e610d1f0c6bdef4e4ef5a924e1b84158306cc1426f2595831",
+  "text_sha256": "6ffac12fed37a0c75cb961f33c759674efb8fbaf3f22b14d234c45d81bd2975e",
+  "code_sha256": "7f07725c1823e9ce223445383c155d42e02c89173215aa6758b57fd2d9543853",
+  "crosscheck": {
+    "day": {
+      "text_clean": 11019,
+      "text_conflicting": 0,
+      "shared": 11019,
+      "mismatches": 0,
+      "matrix_only": 0,
+      "text_only": 0
+    },
+    "night": {
+      "text_clean": 12794,
+      "text_conflicting": 2,
+      "shared": 12794,
+      "mismatches": 0,
+      "matrix_only": 0,
+      "text_only": 0
+    }
+  },
+  "numpy": "2.3.5",
+  "rng": "numpy.default_rng (PCG64)",
+  "seed": "256961907668804174996214958825091601379",
+  "configuration": {
+    "cutoff": "2026-12-15",
+    "windows": [
+      30,
+      100,
+      365,
+      1000,
+      "expanding"
+    ],
+    "alpha": 10,
+    "split": [
+      0.6,
+      0.8
+    ],
+    "selection": "best validation log loss among nonuniform models (challenger only); lowest digit tie; original primary/control random; no promotion",
+    "holdout": "historical previously inspected; exploratory only",
+    "significance": "Bonferroni across 28 positional tests; lag1 p-values approximate",
+    "simulated_replicates_per_position": 10000
+  },
+  "validation": [
+    {
+      "game": 3,
+      "session": "day",
+      "rows": 11019,
+      "first_date": 19950130,
+      "last_date": 20261215,
+      "train": 6611,
+      "validation": 2204,
+      "holdout": 2204,
+      "validation_loss_by_window": {
+        "30": 6.929678943725857,
+        "100": 6.942777520228544,
+        "365": 6.932667391745046,
+        "1000": 6.9204665971087085,
+        "expanding": 6.909984522288101
+      },
+      "uniform_log_loss": 6.907755278982138,
+      "chosen_window": "expanding",
+      "validation_beats_uniform": false,
+      "holdout_log_loss": 6.908836251265628,
+      "holdout_gain_nats_per_draw": -0.0010809722834901336,
+      "holdout_log_e_value": -2.3824629128120653,
+      "exact": 1,
+      "unordered_only": 11,
+      "overlap": 1817,
+      "expected_exact": 2.204,
+      "expected_full": 13.224
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "rows": 12794,
+      "first_date": 19890522,
+      "last_date": 20261215,
+      "train": 7676,
+      "validation": 2559,
+      "holdout": 2559,
+      "validation_loss_by_window": {
+        "30": 6.943581004827065,
+        "100": 6.9440369970836056,
+        "365": 6.9310844484002505,
+        "1000": 6.9169901662036155,
+        "expanding": 6.90883891642214
+      },
+      "uniform_log_loss": 6.907755278982138,
+      "chosen_window": "expanding",
+      "validation_beats_uniform": false,
+      "holdout_log_loss": 6.909630656392263,
+      "holdout_gain_nats_per_draw": -0.001875377410125445,
+      "holdout_log_e_value": -4.799090792510268,
+      "exact": 2,
+      "unordered_only": 13,
+      "overlap": 2093,
+      "expected_exact": 2.559,
+      "expected_full": 15.354000000000001
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "rows": 11019,
+      "first_date": 19950130,
+      "last_date": 20261215,
+      "train": 6611,
+      "validation": 2204,
+      "holdout": 2204,
+      "validation_loss_by_window": {
+        "30": 9.240318382863164,
+        "100": 9.254882134568442,
+        "365": 9.24048386234531,
+        "1000": 9.224668556795146,
+        "expanding": 9.213354227128807
+      },
+      "uniform_log_loss": 9.210340371976184,
+      "chosen_window": "expanding",
+      "validation_beats_uniform": false,
+      "holdout_log_loss": 9.212574391135616,
+      "holdout_gain_nats_per_draw": -0.0022340191594327763,
+      "holdout_log_e_value": -4.923778227391418,
+      "exact": 0,
+      "unordered_only": 4,
+      "overlap": 2136,
+      "expected_exact": 0.2204,
+      "expected_full": 2.0942
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "rows": 12060,
+      "first_date": 19910930,
+      "last_date": 20261215,
+      "train": 7236,
+      "validation": 2412,
+      "holdout": 2412,
+      "validation_loss_by_window": {
+        "30": 9.242190962048236,
+        "100": 9.252441626861124,
+        "365": 9.242078293458965,
+        "1000": 9.22497416214263,
+        "expanding": 9.213014420566573
+      },
+      "uniform_log_loss": 9.210340371976184,
+      "chosen_window": "expanding",
+      "validation_beats_uniform": false,
+      "holdout_log_loss": 9.210450849656588,
+      "holdout_gain_nats_per_draw": -0.0001104776804048413,
+      "holdout_log_e_value": -0.26647216513732097,
+      "exact": 2,
+      "unordered_only": 3,
+      "overlap": 2728,
+      "expected_exact": 0.2412,
+      "expected_full": 3.3084
+    }
+  ],
+  "tests": [
+    {
+      "game": 3,
+      "session": "day",
+      "position": 1,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3197924693784135,
+      "statistic": 6.526315789473684,
+      "p": 0.6894310568943106,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "day",
+      "position": 1,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 69.65959663689972,
+      "p": 0.811459234353937,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "day",
+      "position": 2,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3196523589691376,
+      "statistic": 7.052631578947367,
+      "p": 0.6308369163083691,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "day",
+      "position": 2,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 82.58375351593172,
+      "p": 0.4301650315470723,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "day",
+      "position": 3,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.320413708874207,
+      "statistic": 4.593466424682395,
+      "p": 0.8765123487651235,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "day",
+      "position": 3,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 79.06214210520893,
+      "p": 0.5402128350409247,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 1,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.316869827375621,
+      "statistic": 17.916764361078545,
+      "p": 0.0364963503649635,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 1,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 76.2521078479989,
+      "p": 0.6285097742276085,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 2,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3205594053334737,
+      "statistic": 4.864790933958577,
+      "p": 0.8464153584641536,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 2,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 69.89516312461768,
+      "p": 0.8058886539803901,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 3,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3188441700835725,
+      "statistic": 10.953106682297772,
+      "p": 0.2780721927807219,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "position": 3,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 78.76831077928769,
+      "p": 0.5495184185527585,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 1,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.314886282258319,
+      "statistic": 22.406533575317603,
+      "p": 0.0071992800719928,
+      "bonferroni_p": 0.2015798420157984
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 1,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 82.80088426451837,
+      "p": 0.42357011332299815,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 2,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3195709496024812,
+      "statistic": 7.206896551724137,
+      "p": 0.6104389561043896,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 2,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 76.80683582041206,
+      "p": 0.6112854645522873,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 3,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.318262214763006,
+      "statistic": 11.562613430127042,
+      "p": 0.24437556244375563,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 3,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 65.96772886005833,
+      "p": 0.8868488892076524,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 4,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3193047313675197,
+      "statistic": 7.9056261343012695,
+      "p": 0.5466453354664533,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "position": 4,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 91.36788915760346,
+      "p": 0.20211779007944902,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 1,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.31910865318048,
+      "statistic": 9.54228855721393,
+      "p": 0.39686031396860316,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 1,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 85.59979254293341,
+      "p": 0.34202710126719377,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 2,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3184957087582934,
+      "statistic": 11.499170812603651,
+      "p": 0.23877612238776122,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 2,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 80.65208937884114,
+      "p": 0.49000590694222823,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 3,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.319189938963014,
+      "statistic": 9.028192371475953,
+      "p": 0.43245675432456754,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 3,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 70.5341795772937,
+      "p": 0.7903473447470646,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 4,
+      "test": "uniformity_MC",
+      "replicates": 10000,
+      "entropy_bits": 3.3196581038133974,
+      "statistic": 7.734660033167496,
+      "p": 0.5680431956804319,
+      "bonferroni_p": 1
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "position": 4,
+      "test": "lag1_chi_square_asymptotic",
+      "statistic": 75.67716122332807,
+      "p": 0.6461806387387501,
+      "bonferroni_p": 1
+    }
+  ],
+  "selections": [
+    {
+      "game": 3,
+      "session": "day",
+      "selection": "076",
+      "control": "979",
+      "challenger": "703",
+      "challenger_model": "v004-frequency-challenger-v1",
+      "window": "expanding",
+      "digit_probabilities": [
+        [
+          0.09488263333033546,
+          0.1018976526666067,
+          0.10045867434121773,
+          0.0985700152891447,
+          0.09928950445183919,
+          0.10135803579458584,
+          0.099379440597176,
+          0.10288695026531162,
+          0.09946937674251281,
+          0.1018077165212699
+        ],
+        [
+          0.10423599244536379,
+          0.09713103696375573,
+          0.10072848277722816,
+          0.09425308031297779,
+          0.10171778037593308,
+          0.09461282489432503,
+          0.10261714182930119,
+          0.10108822735857541,
+          0.09955931288784962,
+          0.10405612015469017
+        ],
+        [
+          0.10054861048655454,
+          0.10144797193992265,
+          0.09964924903318644,
+          0.10243726953862757,
+          0.09883982372515514,
+          0.09964924903318644,
+          0.09560212249302995,
+          0.10036873819588092,
+          0.10036873819588092,
+          0.10108822735857541
+        ]
+      ]
+    },
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "727",
+      "control": "698",
+      "challenger": "617",
+      "challenger_model": "v004-frequency-challenger-v1",
+      "window": "expanding",
+      "digit_probabilities": [
+        [
+          0.09647898247246782,
+          0.09717698154180239,
+          0.10113230960136498,
+          0.09803009151543353,
+          0.10074453234062354,
+          0.10245075228788583,
+          0.10524274856522413,
+          0.09694431518535752,
+          0.10307119590507213,
+          0.09872809058476811
+        ],
+        [
+          0.10198541957499613,
+          0.10252830774003413,
+          0.09950364510625097,
+          0.09803009151543353,
+          0.09803009151543353,
+          0.10082208779277183,
+          0.09609120521172639,
+          0.10051186598417869,
+          0.10035675507988212,
+          0.1021405304792927
+        ],
+        [
+          0.0988056460369164,
+          0.10105475414921669,
+          0.10167519776640298,
+          0.10307119590507213,
+          0.0954707615945401,
+          0.09756475880254382,
+          0.10144253140995813,
+          0.10338141771366527,
+          0.10027919962773384,
+          0.09725453699395067
+        ]
+      ]
+    },
+    {
+      "game": 4,
+      "session": "day",
+      "selection": "6512",
+      "control": "0411",
+      "challenger": "8848",
+      "challenger_model": "v004-frequency-challenger-v1",
+      "window": "expanding",
+      "digit_probabilities": [
+        [
+          0.10081841892256498,
+          0.09955931288784962,
+          0.09821027070779746,
+          0.10153790808525946,
+          0.10135803579458584,
+          0.09749078154510298,
+          0.09623167551038762,
+          0.10090835506790179,
+          0.10234733339329076,
+          0.10153790808525946
+        ],
+        [
+          0.09587193092904038,
+          0.09874988757981833,
+          0.09830020685313427,
+          0.10207752495728033,
+          0.10207752495728033,
+          0.09883982372515514,
+          0.10000899361453368,
+          0.09964924903318644,
+          0.10306682255598525,
+          0.10135803579458584
+        ],
+        [
+          0.09758071769043979,
+          0.099379440597176,
+          0.09964924903318644,
+          0.10081841892256498,
+          0.10387624786401654,
+          0.09883982372515514,
+          0.10216746110261714,
+          0.09919956830650238,
+          0.09713103696375573,
+          0.10135803579458584
+        ],
+        [
+          0.10288695026531162,
+          0.09812033456246065,
+          0.10234733339329076,
+          0.0984800791438079,
+          0.102707077974638,
+          0.09596186707437719,
+          0.09497256947567227,
+          0.09794046227178703,
+          0.10450580088137422,
+          0.10207752495728033
+        ]
+      ]
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "6515",
+      "control": "6390",
+      "challenger": "3220",
+      "challenger_model": "v004-frequency-challenger-v1",
+      "window": "expanding",
+      "digit_probabilities": [
+        [
+          0.10008223684210527,
+          0.1,
+          0.09720394736842106,
+          0.10444078947368421,
+          0.09786184210526316,
+          0.10230263157894737,
+          0.10279605263157894,
+          0.1006578947368421,
+          0.09407894736842105,
+          0.10057565789473684
+        ],
+        [
+          0.09925986842105264,
+          0.09884868421052631,
+          0.10452302631578947,
+          0.10016447368421053,
+          0.1015625,
+          0.09958881578947368,
+          0.09671052631578947,
+          0.09942434210526316,
+          0.10148026315789474,
+          0.0984375
+        ],
+        [
+          0.09177631578947368,
+          0.09564144736842105,
+          0.10575657894736842,
+          0.0984375,
+          0.10328947368421053,
+          0.10337171052631579,
+          0.09942434210526316,
+          0.10172697368421052,
+          0.103125,
+          0.09745065789473684
+        ],
+        [
+          0.1040296052631579,
+          0.10057565789473684,
+          0.09950657894736842,
+          0.0984375,
+          0.10032894736842106,
+          0.0959703947368421,
+          0.09983552631578947,
+          0.09786184210526316,
+          0.10370065789473684,
+          0.09975328947368421
+        ]
+      ]
+    }
+  ],
+  "spending": 0,
+  "wagering": 0,
+  "original_algorithm_recovered": false,
+  "limitations": [
+    "Training data ends Dec 15, not updated to Dec 28; no data after cutoff used.",
+    "Original generator not authenticated.",
+    "Historical data already examined; results exploratory, not independent confirmation.",
+    "Challenger is a separate experiment and must never replace the primary random baseline.",
+    "Do not redraw; score uniquely by date/game/session/model."
+  ],
+  "reproducible_python": "import collections, datetime, hashlib, itertools, json, math, pathlib, re, uuid, secrets\nimport numpy as np\nfrom scipy.stats import chi2\nfrom zoneinfo import ZoneInfo\nP=pathlib.Path('upload/Infinity_V004(3).m')\nT=pathlib.Path('upload/Pick3_12_16_2026(2).txt')\nmats={}\nfor g,s,b in re.findall(r'D\\{(\\d),(\\d)\\}\\s*=\\s*\\[(.*?)\\];',P.read_text(),re.S):\n k=int(g)+2; session=['day','night'][int(s)-1]\n a=np.array([[int(x) for x in l.strip().rstrip(';').split()] for l in b.splitlines() if l.strip()])\n assert a.shape[1]==k+1 and np.all(np.diff(a[:,0])>0) and ((a[:,1:]>=0)&(a[:,1:]<=9)).all()\n assert a[-1,0]<=20261215\n for d in a[:,0]: datetime.datetime.strptime(str(d),'%Y%m%d')\n mats[k,session]=a\nassert len(mats)==4\ntxt=collections.defaultdict(set)\nfor line in T.read_text(errors='replace').splitlines():\n m=re.match(r'(\\d{1,2}/\\d{1,2}/\\d{4})',line)\n if m:\n  date=int(datetime.datetime.strptime(m[1],'%m/%d/%Y').strftime('%Y%m%d'))\n  if date>20261215: continue\n  for s,v in re.findall(r'(Day|Night):\\s*(\\d,\\d,\\d)(?=;|\\s*$)',line):\n   txt[s.lower(),date].add(tuple(map(int,v.split(','))))\ncross={}\nfor s in ('day','night'):\n m={int(row[0]):tuple(map(int,row[1:])) for row in mats[3,s]}\n q={d:next(iter(v)) for (ss,d),v in txt.items() if ss==s and len(v)==1}\n shared=m.keys()&q.keys()\n cross[s]={'text_clean':len(q),'text_conflicting':sum(ss==s and len(v)>1 for (ss,d),v in txt.items()),'shared':len(shared),'mismatches':sum(m[d]!=q[d] for d in shared),'matrix_only':len(m.keys()-q.keys()),'text_only':len(q.keys()-m.keys())}\n assert not cross[s]['mismatches'],cross\nseed=secrets.randbits(128)\nrng=np.random.default_rng(seed)\nsummary=[]; outputs=[]; tests=[]\nfor (k,s),a in sorted(mats.items()):\n x=a[:,1:];n=len(x);t=int(.6*n);u=int(.8*n);idx=np.arange(t,n)\n prefix=np.concatenate([np.zeros((1,k,10),dtype=np.int64),np.cumsum(np.eye(10,dtype=np.int64)[x],axis=0)])\n wins=[30,100,365,1000,'expanding']\n def probabilities(w):\n  start=np.zeros_like(idx) if w=='expanding' else np.maximum(0,idx-w)\n  return (prefix[idx]-prefix[start]+10)/(idx-start+100)[:,None,None]\n probs=[probabilities(w) for w in wins]\n losses=[-np.log(p[np.arange(n-t)[:,None],np.arange(k),x[t:]]).sum(1) for p in probs]\n vals=[float(l[:u-t].mean()) for l in losses]\n best=int(np.argmin(vals));w=wins[best];baseline=k*np.log(10)\n h=probs[best][u-t:];actual=x[u:]; pred=h.argmax(2)\n ex=np.all(pred==actual,axis=1)\n ov=np.minimum(np.eye(10,dtype=int)[pred].sum(1),np.eye(10,dtype=int)[actual].sum(1)).sum(1)\n expected_full=sum(math.factorial(k)/math.prod(math.factorial(int(c)) for c in np.bincount(row,minlength=10))/10**k for row in pred)\n delta=float(baseline-losses[best][u-t:].mean()); log_e=float(np.sum(baseline-losses[best][u-t:]))\n st=0 if w=='expanding' else max(0,n-w)\n p=(prefix[n]-prefix[st]+10)/(n-st+100)\n # Challenger fixed non-uniform validation winner, including if uniform wins; no model promoted.\n challenger=''.join(str(d) for d in p.argmax(1))\n def uniform():return f'{rng.integers(10**k):0{k}d}'\n outputs.append({'game':k,'session':s,'selection':uniform(),'control':uniform(),'challenger':challenger,'challenger_model':'v004-frequency-challenger-v1','window':w,'digit_probabilities':p.tolist()})\n summary.append({'game':k,'session':s,'rows':n,'first_date':int(a[0,0]),'last_date':int(a[-1,0]),'train':t,'validation':u-t,'holdout':n-u,'validation_loss_by_window':dict(zip(map(str,wins),vals)),'uniform_log_loss':float(baseline),'chosen_window':w,'validation_beats_uniform':bool(vals[best]<baseline),'holdout_log_loss':float(losses[best][u-t:].mean()),'holdout_gain_nats_per_draw':delta,'holdout_log_e_value':log_e,'exact':int(ex.sum()),'unordered_only':int(((ov==k)&~ex).sum()),'overlap':int(ov.sum()),'expected_exact':(n-u)/10**k,'expected_full':expected_full})\n z=actual\n for j in range(k):\n  counts=np.bincount(z[:,j],minlength=10); p0=counts/counts.sum(); ent=float(-np.sum(p0[p0>0]*np.log2(p0[p0>0])))\n  stat=float(np.sum((counts-len(z)/10)**2/(len(z)/10)))\n  sims=rng.multinomial(len(z),np.ones(10)/10,size=10000)\n  simstat=np.sum((sims-len(z)/10)**2/(len(z)/10),axis=1)\n  tests.append({'game':k,'session':s,'position':j+1,'test':'uniformity_MC','replicates':10000,'entropy_bits':ent,'statistic':stat,'p':float((1+np.sum(simstat>=stat))/(10001))})\n  tab=np.zeros((10,10),dtype=int);np.add.at(tab,(z[:-1,j],z[1:,j]),1)\n  expected=tab.sum(1)[:,None]*tab.sum(0)[None,:]/tab.sum()\n  statistic=float(np.sum((tab-expected)**2/expected))\n  tests.append({'game':k,'session':s,'position':j+1,'test':'lag1_chi_square_asymptotic','statistic':statistic,'p':float(chi2.sf(statistic,81))})\nfor x in tests:x['bonferroni_p']=min(1,x['p']*len(tests))\nnow=datetime.datetime.now(datetime.timezone.utc)\nrecord={'run_id':f'ISR-PHASEII-{now:%Y%m%dT%H%M%SZ}-{uuid.uuid4().hex[:8]}','utc':now.isoformat(),'eastern':now.astimezone(ZoneInfo('America/New_York')).isoformat(),'date':'2026-12-29','model':'uniform-independent-v1','challenger_model':'v004-frequency-challenger-v1','source':'User-provided Infinity_V004(3).m embedded history, not independently official-source audited; Pick3 TXT cross-check','matrix_sha256':hashlib.sha256(P.read_bytes()).hexdigest(),'text_sha256':hashlib.sha256(T.read_bytes()).hexdigest(),'code_sha256':hashlib.sha256(pathlib.Path(__file__).read_bytes()).hexdigest(),'crosscheck':cross,'numpy':np.__version__,'rng':'numpy.default_rng (PCG64)','seed':str(seed),'configuration':{'cutoff':'2026-12-15','windows':[30,100,365,1000,'expanding'],'alpha':10,'split':[.6,.8],'selection':'best validation log loss among nonuniform models (challenger only); lowest digit tie; original primary/control random; no promotion','holdout':'historical previously inspected; exploratory only','significance':'Bonferroni across 28 positional tests; lag1 p-values approximate','simulated_replicates_per_position':10000},'validation':summary,'tests':tests,'selections':outputs,'spending':0,'wagering':0,'original_algorithm_recovered':False,'limitations':['Training data ends Dec 15, not updated to Dec 28; no data after cutoff used.','Original generator not authenticated.','Historical data already examined; results exploratory, not independent confirmation.','Challenger is a separate experiment and must never replace the primary random baseline.','Do not redraw; score uniquely by date/game/session/model.']}\npathlib.Path('/tmp/infinity_phaseii_record.json').write_text(json.dumps(record,indent=2))\nprint(json.dumps({k:record[k] for k in ['utc','eastern','run_id','crosscheck','validation','selections']},indent=2))\nprint('tests',len(tests),'min corrected p',min(x['bonferroni_p'] for x in tests),'count significant',sum(x['bonferroni_p']<.05 for x in tests))\n",
+  "notes": "All four challenger outputs independently reproduce reported December 16 sets from the frozen December 15 dataset. This does not authenticate original generator; uniform won all validation/holdout comparisons. Separate prospective challenger only. Earliest record; scheduled run must reuse these sets and score three methods separately."
+}
