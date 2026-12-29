@@ -1,0 +1,53 @@
+{
+  "run_id": "ISR-20261229-042932Z",
+  "utc": "2026-12-29T04:29:32Z",
+  "eastern": "2026-12-28T23:29:32-05:00",
+  "model": "uniform-independent-v1",
+  "predraw_commit": "a6bedf303fe00b7077e532c15d7c5e44d6421cb3",
+  "prior_checkpoint": "967284178a8dea644aa9a2f3000bf7b5c103d963",
+  "sources": [
+    "https://www.valottery.com/home",
+    "https://www.valottery.com/checkmynumbers",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "tests": [
+    "Retrieved afternoon checkpoint and original pre-draw record",
+    "Checked official results: daytime 833 and 8838 confirmed; nighttime not displayed in retrieved sources",
+    "No new eligible results; no duplicate scoring"
+  ],
+  "cumulative": {
+    "draws": 18,
+    "digits": 63,
+    "primary_overlap": 21,
+    "primary_exact": 0,
+    "primary_unordered_only": 1,
+    "control_overlap": 14,
+    "control_exact": 0,
+    "control_unordered_only": 0
+  },
+  "cumulative_basis": "Carried forward from afternoon checkpoint, not independently audited in this run",
+  "pending": [
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "457",
+      "control": "744"
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "1107",
+      "control": "2935"
+    }
+  ],
+  "missing": [
+    "Dec27 night checkpoint gap; scored now not backdated",
+    "Dec24-26 carried forward without full independent audit",
+    "Original algorithm and locked historical dataset unavailable; retrospective testing not performed",
+    "Git history not inherently immutable",
+    "Dec28 night pending",
+    "Historical source records not independently audited; prior score arithmetic corrected where needed"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
