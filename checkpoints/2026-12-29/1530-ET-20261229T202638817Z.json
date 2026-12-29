@@ -1,0 +1,1044 @@
+{
+  "run_id": "ISR-2026-12-29T20:26:38.817Z",
+  "utc": "2026-12-29T20:26:38.817Z",
+  "eastern": "2026-12-29T15:26:38.817-05:00",
+  "date": "2026-12-29",
+  "model": "uniform-independent-v1",
+  "challenger_model": "v004-frequency-challenger-v1",
+  "predraw_commit": "ae3634e0d8cfcaa190d3ad82ee5916eb119887f9",
+  "previous_checkpoint": "checkpoints/2026-12-29/1130-ET-20261229T163014607Z.json",
+  "sources": [
+    "https://www.valottery.com/checkmynumbers",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "tests": [
+    "Reread pinned selections and previous checkpoint",
+    "Verified Dec29 day and Dec28 night official results",
+    "Recomputed multiset scores and exact conditional null distributions for 22 unique draws, 46 cohort scores",
+    "Scored frozen challenger probability log loss"
+  ],
+  "scored": [
+    {
+      "date": "2026-12-24",
+      "game": 3,
+      "session": "day",
+      "selection": "228",
+      "control": "540",
+      "result": "568",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 0.488
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "game": 3,
+      "session": "night",
+      "selection": "281",
+      "control": "319",
+      "result": "798",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "game": 4,
+      "session": "day",
+      "selection": "4018",
+      "control": "7245",
+      "result": "9352",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.4284
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "game": 4,
+      "session": "night",
+      "selection": "6840",
+      "control": "7256",
+      "result": "0640",
+      "primary": {
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.0744
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.8704
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "game": 3,
+      "session": "day",
+      "selection": "967",
+      "control": "633",
+      "result": "003",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 0.488
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "game": 3,
+      "session": "night",
+      "selection": "100",
+      "control": "066",
+      "result": "765",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 0.488
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "game": 4,
+      "session": "day",
+      "selection": "3641",
+      "control": "8605",
+      "result": "2616",
+      "primary": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.4284
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.8704
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "game": 4,
+      "session": "night",
+      "selection": "7464",
+      "control": "6850",
+      "result": "3705",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0011,
+          "distribution": [
+            0.2401,
+            0.4762,
+            0.2445,
+            0.038,
+            0.0012
+          ],
+          "expected_overlap": 1.084,
+          "tail": 0.7599
+        }
+      },
+      "control_score": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.4284
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "game": 3,
+      "session": "day",
+      "selection": "069",
+      "control": "901",
+      "result": "614",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "game": 4,
+      "session": "day",
+      "selection": "7667",
+      "control": "7984",
+      "result": "0066",
+      "primary": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0005,
+          "distribution": [
+            0.4096,
+            0.4096,
+            0.1602,
+            0.02,
+            0.0006
+          ],
+          "expected_overlap": 0.7924,
+          "tail": 0.1808
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "game": 3,
+      "session": "night",
+      "selection": "197",
+      "control": "713",
+      "result": "282",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "game": 4,
+      "session": "night",
+      "selection": "8687",
+      "control": "4494",
+      "result": "9626",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0011,
+          "distribution": [
+            0.2401,
+            0.4762,
+            0.2445,
+            0.038,
+            0.0012
+          ],
+          "expected_overlap": 1.084,
+          "tail": 0.7599
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0003,
+          "distribution": [
+            0.4096,
+            0.4513,
+            0.1252,
+            0.0135,
+            0.0004
+          ],
+          "expected_overlap": 0.7438,
+          "tail": 0.5904
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "game": 3,
+      "session": "day",
+      "selection": "430",
+      "control": "157",
+      "result": "009",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "game": 3,
+      "session": "night",
+      "selection": "365",
+      "control": "728",
+      "result": "934",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "game": 4,
+      "session": "day",
+      "selection": "3714",
+      "control": "5862",
+      "result": "4371",
+      "primary": {
+        "overlap": 4,
+        "exact": 0,
+        "unordered_only": 1,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.0024
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "game": 4,
+      "session": "night",
+      "selection": "9651",
+      "control": "2618",
+      "result": "0459",
+      "primary": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.4284
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "game": 3,
+      "session": "day",
+      "selection": "747",
+      "control": "857",
+      "result": "833",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 0.657
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "game": 4,
+      "session": "day",
+      "selection": "3961",
+      "control": "9998",
+      "result": "8838",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.8704
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0003,
+          "distribution": [
+            0.4096,
+            0.4513,
+            0.1252,
+            0.0135,
+            0.0004
+          ],
+          "expected_overlap": 0.7438,
+          "tail": 0.5904
+        }
+      }
+    },
+    {
+      "session": "night",
+      "game": 3,
+      "selection": "457",
+      "control": "744",
+      "date": "2026-12-28",
+      "result": "883",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 1
+        }
+      }
+    },
+    {
+      "session": "night",
+      "game": 4,
+      "selection": "1107",
+      "control": "2935",
+      "date": "2026-12-28",
+      "result": "6025",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0011,
+          "distribution": [
+            0.2401,
+            0.4762,
+            0.2445,
+            0.038,
+            0.0012
+          ],
+          "expected_overlap": 1.084,
+          "tail": 0.7599
+        }
+      },
+      "control_score": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.4284
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "game": 3,
+      "session": "day",
+      "selection": "076",
+      "control": "979",
+      "challenger": "703",
+      "result": "292",
+      "primary": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      },
+      "control_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.002,
+          "distribution": [
+            0.512,
+            0.409,
+            0.076,
+            0.003
+          ],
+          "expected_overlap": 0.57,
+          "tail": 0.488
+        }
+      },
+      "challenger_score": {
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.001,
+          "unordered_only": 0.005,
+          "distribution": [
+            0.343,
+            0.507,
+            0.144,
+            0.006
+          ],
+          "expected_overlap": 0.813,
+          "tail": 1
+        }
+      },
+      "challenger_log_loss": 6.866932513539641,
+      "uniform_log_loss": 6.907755278982138
+    },
+    {
+      "date": "2026-12-29",
+      "game": 4,
+      "session": "day",
+      "selection": "6512",
+      "control": "0411",
+      "challenger": "8848",
+      "result": "0198",
+      "primary": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0023,
+          "distribution": [
+            0.1296,
+            0.442,
+            0.354,
+            0.072,
+            0.0024
+          ],
+          "expected_overlap": 1.3756,
+          "tail": 0.8704
+        }
+      },
+      "control_score": {
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0011,
+          "distribution": [
+            0.2401,
+            0.4762,
+            0.2445,
+            0.038,
+            0.0012
+          ],
+          "expected_overlap": 1.084,
+          "tail": 0.2837
+        }
+      },
+      "challenger_score": {
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0,
+        "chance": {
+          "exact": 0.0001,
+          "unordered_only": 0.0003,
+          "distribution": [
+            0.4096,
+            0.4513,
+            0.1252,
+            0.0135,
+            0.0004
+          ],
+          "expected_overlap": 0.7438,
+          "tail": 0.5904
+        }
+      },
+      "challenger_log_loss": 9.157208046219727,
+      "uniform_log_loss": 9.210340371976184
+    }
+  ],
+  "cumulative": {
+    "primary": {
+      "draws": 22,
+      "digits": 77,
+      "overlap": 23,
+      "exact": 0,
+      "unordered_only": 1,
+      "expected_overlap": 21.887599999999996
+    },
+    "control": {
+      "draws": 22,
+      "digits": 77,
+      "overlap": 19,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 21.547400000000003
+    },
+    "challenger": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 1,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.5568
+    }
+  },
+  "missing": [
+    "Dec24–27 official source audit incomplete; carried from previous checkpoint",
+    "No fresh retrospective tests or source dataset reread",
+    "Original source unauthenticated",
+    "Night results pending",
+    "Git history not inherently immutable; commit timing carried from prior attestation"
+  ],
+  "spending": 0,
+  "wagering": 0
+}
