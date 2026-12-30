@@ -1,0 +1,51 @@
+{
+  "run_id": "ISR-2026-12-30-1530-ET-v1",
+  "utc": "2026-12-30T20:28:55Z",
+  "eastern": "2026-12-30T15:28:55-05:00",
+  "timestamp_type": "run start",
+  "model_version": "verification-v1",
+  "source": "https://vl-cmsprd-594330-cd.azurewebsites.net/checkmynumbers",
+  "crosscheck": "https://www.lotterypost.com/results/va",
+  "results": {
+    "pick3_day": "597",
+    "pick3_fireball": 1,
+    "pick4_day": "0743",
+    "pick4_fireball": 7
+  },
+  "tests": [
+    "Read pinned audit",
+    "Checked ten recent repository commits; latest was morning audit",
+    "Verified official daytime outcomes against independent archive"
+  ],
+  "eligible_new_draws": 0,
+  "cumulative": {
+    "primary": {
+      "draws": 24,
+      "overlap": 25,
+      "digits": 84,
+      "exact": 0,
+      "unordered_only": 1
+    },
+    "control": {
+      "draws": 24,
+      "overlap": 21,
+      "digits": 84,
+      "exact": 0,
+      "unordered_only": 0
+    },
+    "frozen": {
+      "draws": 4,
+      "overlap": 2,
+      "digits": 14,
+      "exact": 0,
+      "unordered_only": 0
+    }
+  },
+  "blockers": [
+    "No December 30 pre-draw commit identified in recent commit listing; morning run reported no generation",
+    "No new simulations or retrospective tests",
+    "Night results not yet drawn"
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0
+}
