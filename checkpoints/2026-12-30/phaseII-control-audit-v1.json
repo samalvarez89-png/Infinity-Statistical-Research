@@ -1,0 +1,1065 @@
+{
+  "run_id": "ISR-PHASEII-CONTROL-AUDIT-2026-12-30T14:38:03.292Z",
+  "date": "2026-12-30",
+  "utc": "2026-12-30T14:38:03.292Z",
+  "eastern": "2026-12-30T09:38:03.292-05:00",
+  "model_version": "phaseII-control-audit-v1",
+  "source_records": {
+    "afternoon_checkpoint": "58fa0eda8545db5de9c50657aef73f548175163f:checkpoints/2026-12-29/1530-ET-20261229T202638817Z.json",
+    "frozen_probability_record": "ae3634e0d8cfcaa190d3ad82ee5916eb119887f9:predraw/2026-12-29/phaseII-144722Z.json"
+  },
+  "provenance": {
+    "official_dec29": "https://vl-cmsprd-594330-cd.azurewebsites.net/checkmynumbers",
+    "archive_crosscheck_1": "https://www.lotteryvalley.com/virginia/past-results",
+    "archive_crosscheck_pick3": "https://va.pick-3.com/numbers/2026",
+    "archive_crosscheck_pick4": "https://www.lotterypost.com/results/va/pick4/calendar",
+    "note": "Official Dec29 day/night reverified; Dec16–28 training extension agrees in two third-party archives, with Dec24–28 matching prior checkpoint. Not a fresh complete official-source audit of those dates or the 46,892-row embedded base."
+  },
+  "tests_executed": [
+    "Recomputed all 24 paired cohort rows from digit strings, adding missing eligible Dec29 nighttime rows from pinned pre-draw record and official results",
+    "Exact enumeration of multiset overlap distributions using all 10^game possible uniform outcomes, conditional on each selection; exact convolution across draws and separate fixed-result conditional random-selection null",
+    "100,000 repeated pairs of cumulative random overlap totals from the exact fixed-result null; exact paired difference convolution cross-check",
+    "Recovered per-position integer counts from frozen probabilities and verified round trip and row sums; appended 14 past results per game/session (56 draws) as provisional research input"
+  ],
+  "rows": [
+    {
+      "date": "2026-12-24",
+      "game": 3,
+      "session": "day",
+      "selection": "228",
+      "control": "540",
+      "result": "568"
+    },
+    {
+      "date": "2026-12-24",
+      "game": 3,
+      "session": "night",
+      "selection": "281",
+      "control": "319",
+      "result": "798"
+    },
+    {
+      "date": "2026-12-24",
+      "game": 4,
+      "session": "day",
+      "selection": "4018",
+      "control": "7245",
+      "result": "9352"
+    },
+    {
+      "date": "2026-12-24",
+      "game": 4,
+      "session": "night",
+      "selection": "6840",
+      "control": "7256",
+      "result": "0640"
+    },
+    {
+      "date": "2026-12-25",
+      "game": 3,
+      "session": "day",
+      "selection": "967",
+      "control": "633",
+      "result": "003"
+    },
+    {
+      "date": "2026-12-25",
+      "game": 3,
+      "session": "night",
+      "selection": "100",
+      "control": "066",
+      "result": "765"
+    },
+    {
+      "date": "2026-12-25",
+      "game": 4,
+      "session": "day",
+      "selection": "3641",
+      "control": "8605",
+      "result": "2616"
+    },
+    {
+      "date": "2026-12-25",
+      "game": 4,
+      "session": "night",
+      "selection": "7464",
+      "control": "6850",
+      "result": "3705"
+    },
+    {
+      "date": "2026-12-26",
+      "game": 3,
+      "session": "day",
+      "selection": "069",
+      "control": "901",
+      "result": "614"
+    },
+    {
+      "date": "2026-12-26",
+      "game": 4,
+      "session": "day",
+      "selection": "7667",
+      "control": "7984",
+      "result": "0066"
+    },
+    {
+      "date": "2026-12-26",
+      "game": 3,
+      "session": "night",
+      "selection": "197",
+      "control": "713",
+      "result": "282"
+    },
+    {
+      "date": "2026-12-26",
+      "game": 4,
+      "session": "night",
+      "selection": "8687",
+      "control": "4494",
+      "result": "9626"
+    },
+    {
+      "date": "2026-12-27",
+      "game": 3,
+      "session": "day",
+      "selection": "430",
+      "control": "157",
+      "result": "009"
+    },
+    {
+      "date": "2026-12-27",
+      "game": 3,
+      "session": "night",
+      "selection": "365",
+      "control": "728",
+      "result": "934"
+    },
+    {
+      "date": "2026-12-27",
+      "game": 4,
+      "session": "day",
+      "selection": "3714",
+      "control": "5862",
+      "result": "4371"
+    },
+    {
+      "date": "2026-12-27",
+      "game": 4,
+      "session": "night",
+      "selection": "9651",
+      "control": "2618",
+      "result": "0459"
+    },
+    {
+      "date": "2026-12-28",
+      "game": 3,
+      "session": "day",
+      "selection": "747",
+      "control": "857",
+      "result": "833"
+    },
+    {
+      "date": "2026-12-28",
+      "game": 4,
+      "session": "day",
+      "selection": "3961",
+      "control": "9998",
+      "result": "8838"
+    },
+    {
+      "date": "2026-12-28",
+      "game": 3,
+      "session": "night",
+      "selection": "457",
+      "control": "744",
+      "result": "883"
+    },
+    {
+      "date": "2026-12-28",
+      "game": 4,
+      "session": "night",
+      "selection": "1107",
+      "control": "2935",
+      "result": "6025"
+    },
+    {
+      "date": "2026-12-29",
+      "game": 3,
+      "session": "day",
+      "selection": "076",
+      "control": "979",
+      "result": "292",
+      "challenger": "703"
+    },
+    {
+      "date": "2026-12-29",
+      "game": 4,
+      "session": "day",
+      "selection": "6512",
+      "control": "0411",
+      "result": "0198",
+      "challenger": "8848"
+    },
+    {
+      "date": "2026-12-29",
+      "game": 3,
+      "session": "night",
+      "selection": "727",
+      "control": "698",
+      "challenger": "617",
+      "result": "393"
+    },
+    {
+      "date": "2026-12-29",
+      "game": 4,
+      "session": "night",
+      "selection": "6515",
+      "control": "6390",
+      "challenger": "3220",
+      "result": "0015"
+    }
+  ],
+  "summary": {
+    "primary": {
+      "draws": 24,
+      "digits": 84,
+      "overlap": 25,
+      "rate": 0.2976190476190476,
+      "exact": 0,
+      "unordered_only": 1,
+      "expected_exact": 0.0132,
+      "expected_unordered_only": 0.06899999999999998,
+      "fixed_selection_null": {
+        "mean": 23.541599999999992,
+        "central95": [
+          17,
+          31
+        ],
+        "upper_tail": 0.391740205762938
+      },
+      "fixed_result_uniform_null": {
+        "mean": 22.180799999999994,
+        "central95": [
+          15,
+          29
+        ],
+        "upper_tail": 0.2564521542330867
+      }
+    },
+    "control": {
+      "draws": 24,
+      "digits": 84,
+      "overlap": 21,
+      "rate": 0.25,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_exact": 0.0132,
+      "expected_unordered_only": 0.07039999999999998,
+      "fixed_selection_null": {
+        "mean": 23.73599999999999,
+        "central95": [
+          17,
+          31
+        ],
+        "upper_tail": 0.814735664234451
+      },
+      "fixed_result_uniform_null": {
+        "mean": 22.180799999999994,
+        "central95": [
+          15,
+          29
+        ],
+        "upper_tail": 0.6763631336912763
+      }
+    },
+    "frozen": {
+      "draws": 4,
+      "digits": 14,
+      "overlap": 2,
+      "rate": 0.14285714285714285,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_exact": 0.0022,
+      "expected_unordered_only": 0.0114,
+      "fixed_selection_null": {
+        "mean": 3.4538,
+        "central95": [
+          1,
+          6
+        ],
+        "upper_tail": 0.9185295157591901
+      },
+      "fixed_result_uniform_null": {
+        "mean": 3.5995999999999997,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.9348124193587198
+      }
+    }
+  },
+  "comparison": {
+    "observed_control_minus_primary": -4,
+    "exact_one_sided": 0.8124306528458649,
+    "exact_two_sided": 0.49035416522006425,
+    "monte_carlo": {
+      "replicates": 100000,
+      "seed": 20261230,
+      "rng": "xorshift32",
+      "method": "independent inverse-CDF sampling from convolution of uniform-digit overlap distributions conditional on observed draw results",
+      "counts": {
+        "primary_ge": 25768,
+        "control_ge": 67549,
+        "control_minus_primary_ge": 81196,
+        "absolute_gap_ge": 49018
+      }
+    }
+  },
+  "training_extension": {
+    "results": [
+      [
+        "037",
+        "082",
+        "4772",
+        "2930"
+      ],
+      [
+        "160",
+        "698",
+        "2717",
+        "3140"
+      ],
+      [
+        "358",
+        "414",
+        "1354",
+        "2288"
+      ],
+      [
+        "293",
+        "872",
+        "3653",
+        "3614"
+      ],
+      [
+        "279",
+        "907",
+        "7224",
+        "1998"
+      ],
+      [
+        "771",
+        "207",
+        "6954",
+        "1373"
+      ],
+      [
+        "428",
+        "601",
+        "9897",
+        "1250"
+      ],
+      [
+        "013",
+        "372",
+        "7683",
+        "2590"
+      ],
+      [
+        "568",
+        "798",
+        "9352",
+        "0640"
+      ],
+      [
+        "003",
+        "765",
+        "2616",
+        "3705"
+      ],
+      [
+        "614",
+        "282",
+        "0066",
+        "9626"
+      ],
+      [
+        "009",
+        "934",
+        "4371",
+        "0459"
+      ],
+      [
+        "833",
+        "883",
+        "8838",
+        "6025"
+      ],
+      [
+        "292",
+        "393",
+        "0198",
+        "0015"
+      ]
+    ],
+    "counts": [
+      {
+        "game": 3,
+        "session": "day",
+        "base_n": 11019,
+        "base_counts": [
+          [
+            1045,
+            1123,
+            1107,
+            1086,
+            1094,
+            1117,
+            1095,
+            1134,
+            1096,
+            1122
+          ],
+          [
+            1149,
+            1070,
+            1110,
+            1038,
+            1121,
+            1042,
+            1131,
+            1114,
+            1097,
+            1147
+          ],
+          [
+            1108,
+            1118,
+            1098,
+            1129,
+            1089,
+            1098,
+            1053,
+            1106,
+            1106,
+            1114
+          ]
+        ],
+        "updated_n": 11033,
+        "updated_counts": [
+          [
+            1049,
+            1124,
+            1110,
+            1087,
+            1095,
+            1118,
+            1096,
+            1135,
+            1097,
+            1122
+          ],
+          [
+            1151,
+            1072,
+            1111,
+            1040,
+            1121,
+            1043,
+            1133,
+            1116,
+            1097,
+            1149
+          ],
+          [
+            1109,
+            1119,
+            1099,
+            1133,
+            1090,
+            1098,
+            1053,
+            1107,
+            1109,
+            1116
+          ]
+        ],
+        "probabilities": [
+          [
+            0.09512260846133118,
+            0.10185933710590138,
+            0.10060181442558161,
+            0.09853588430791341,
+            0.09925446869666757,
+            0.10132039881433576,
+            0.09934429174526184,
+            0.10284739064043834,
+            0.09943411479385611,
+            0.10167969100871284
+          ],
+          [
+            0.10428455941794665,
+            0.09718853857899937,
+            0.10069163747417588,
+            0.09431420102398276,
+            0.10158986796011857,
+            0.09458367016976556,
+            0.1026677445432498,
+            0.10114075271714722,
+            0.09943411479385611,
+            0.10410491332075811
+          ],
+          [
+            0.10051199137698734,
+            0.10141022186293003,
+            0.09961376089104464,
+            0.1026677445432498,
+            0.09880535345369622,
+            0.09952393784245037,
+            0.09548190065570826,
+            0.1003323452797988,
+            0.10051199137698734,
+            0.10114075271714722
+          ]
+        ]
+      },
+      {
+        "game": 3,
+        "session": "night",
+        "base_n": 12794,
+        "base_counts": [
+          [
+            1234,
+            1243,
+            1294,
+            1254,
+            1289,
+            1311,
+            1347,
+            1240,
+            1319,
+            1263
+          ],
+          [
+            1305,
+            1312,
+            1273,
+            1254,
+            1254,
+            1290,
+            1229,
+            1286,
+            1284,
+            1307
+          ],
+          [
+            1264,
+            1293,
+            1301,
+            1319,
+            1221,
+            1248,
+            1298,
+            1323,
+            1283,
+            1244
+          ]
+        ],
+        "updated_n": 12808,
+        "updated_counts": [
+          [
+            1235,
+            1243,
+            1296,
+            1256,
+            1290,
+            1311,
+            1349,
+            1242,
+            1321,
+            1265
+          ],
+          [
+            1308,
+            1313,
+            1273,
+            1255,
+            1254,
+            1290,
+            1230,
+            1288,
+            1287,
+            1310
+          ],
+          [
+            1264,
+            1294,
+            1305,
+            1321,
+            1223,
+            1249,
+            1298,
+            1325,
+            1285,
+            1244
+          ]
+        ],
+        "probabilities": [
+          [
+            0.09645181282925318,
+            0.09707158351409978,
+            0.10117756430120856,
+            0.09807871087697552,
+            0.1007127362875736,
+            0.10233963433529594,
+            0.10528354508831732,
+            0.09699411217849396,
+            0.1031143476913542,
+            0.09877595289742795
+          ],
+          [
+            0.10210722032847847,
+            0.10249457700650759,
+            0.09939572358227455,
+            0.09800123954136969,
+            0.09792376820576387,
+            0.1007127362875736,
+            0.09606445615122405,
+            0.10055779361636194,
+            0.10048032228075612,
+            0.10226216299969011
+          ],
+          [
+            0.09869848156182212,
+            0.1010226216299969,
+            0.10187480632166099,
+            0.1031143476913542,
+            0.09552215680198327,
+            0.09753641152773473,
+            0.1013325069724202,
+            0.1034242330337775,
+            0.10032537960954446,
+            0.09714905484970561
+          ]
+        ]
+      },
+      {
+        "game": 4,
+        "session": "day",
+        "base_n": 11019,
+        "base_counts": [
+          [
+            1111,
+            1097,
+            1082,
+            1119,
+            1117,
+            1074,
+            1060,
+            1112,
+            1128,
+            1119
+          ],
+          [
+            1056,
+            1088,
+            1083,
+            1125,
+            1125,
+            1089,
+            1102,
+            1098,
+            1136,
+            1117
+          ],
+          [
+            1075,
+            1095,
+            1098,
+            1111,
+            1145,
+            1089,
+            1126,
+            1093,
+            1070,
+            1117
+          ],
+          [
+            1134,
+            1081,
+            1128,
+            1085,
+            1132,
+            1057,
+            1046,
+            1079,
+            1152,
+            1125
+          ]
+        ],
+        "updated_n": 11033,
+        "updated_counts": [
+          [
+            1113,
+            1098,
+            1084,
+            1120,
+            1119,
+            1074,
+            1061,
+            1114,
+            1129,
+            1121
+          ],
+          [
+            1057,
+            1089,
+            1084,
+            1128,
+            1125,
+            1089,
+            1105,
+            1100,
+            1138,
+            1118
+          ],
+          [
+            1075,
+            1097,
+            1099,
+            1112,
+            1145,
+            1093,
+            1127,
+            1095,
+            1071,
+            1119
+          ],
+          [
+            1134,
+            1082,
+            1130,
+            1087,
+            1135,
+            1057,
+            1048,
+            1081,
+            1154,
+            1125
+          ]
+        ],
+        "probabilities": [
+          [
+            0.1008712835713644,
+            0.09952393784245037,
+            0.0982664151621306,
+            0.1015000449115243,
+            0.10141022186293003,
+            0.09736818467618791,
+            0.09620048504446241,
+            0.10096110661995868,
+            0.10230845234887272,
+            0.10158986796011857
+          ],
+          [
+            0.09584119285008533,
+            0.09871553040510195,
+            0.0982664151621306,
+            0.10221862930027845,
+            0.10194916015449565,
+            0.09871553040510195,
+            0.10015269918261026,
+            0.0997035839396389,
+            0.10311685978622115,
+            0.10132039881433576
+          ],
+          [
+            0.09745800772478218,
+            0.09943411479385611,
+            0.09961376089104464,
+            0.10078146052277014,
+            0.10374562112638103,
+            0.09907482259947903,
+            0.10212880625168418,
+            0.09925446869666757,
+            0.0970987155304051,
+            0.10141022186293003
+          ],
+          [
+            0.10275756759184407,
+            0.09808676906494207,
+            0.10239827539746699,
+            0.09853588430791341,
+            0.10284739064043834,
+            0.09584119285008533,
+            0.09503278541273691,
+            0.0979969460163478,
+            0.10455402856372946,
+            0.10194916015449565
+          ]
+        ]
+      },
+      {
+        "game": 4,
+        "session": "night",
+        "base_n": 12060,
+        "base_counts": [
+          [
+            1207,
+            1206,
+            1172,
+            1260,
+            1180,
+            1234,
+            1240,
+            1214,
+            1134,
+            1213
+          ],
+          [
+            1197,
+            1192,
+            1261,
+            1208,
+            1225,
+            1201,
+            1166,
+            1199,
+            1224,
+            1187
+          ],
+          [
+            1106,
+            1153,
+            1276,
+            1187,
+            1246,
+            1247,
+            1199,
+            1227,
+            1244,
+            1175
+          ],
+          [
+            1255,
+            1213,
+            1200,
+            1187,
+            1210,
+            1157,
+            1204,
+            1180,
+            1251,
+            1203
+          ]
+        ],
+        "updated_n": 12074,
+        "updated_counts": [
+          [
+            1210,
+            1209,
+            1175,
+            1263,
+            1180,
+            1234,
+            1241,
+            1214,
+            1134,
+            1214
+          ],
+          [
+            1199,
+            1193,
+            1263,
+            1209,
+            1226,
+            1202,
+            1169,
+            1200,
+            1224,
+            1189
+          ],
+          [
+            1107,
+            1155,
+            1278,
+            1188,
+            1248,
+            1249,
+            1199,
+            1228,
+            1245,
+            1177
+          ],
+          [
+            1260,
+            1213,
+            1200,
+            1188,
+            1211,
+            1160,
+            1205,
+            1180,
+            1253,
+            1204
+          ]
+        ],
+        "probabilities": [
+          [
+            0.10021356990307212,
+            0.10013142763265977,
+            0.09733859043863972,
+            0.10456711023492689,
+            0.0977493017907015,
+            0.10218498439296862,
+            0.1027599802858551,
+            0.10054213898472154,
+            0.0939707573517332,
+            0.10054213898472154
+          ],
+          [
+            0.09931000492853623,
+            0.0988171513060621,
+            0.10456711023492689,
+            0.10013142763265977,
+            0.10152784622966979,
+            0.09955643173977329,
+            0.0968457368161656,
+            0.09939214719894858,
+            0.10136356168884508,
+            0.09848858222441269
+          ],
+          [
+            0.09175291605059964,
+            0.09569574503039265,
+            0.1057992442911122,
+            0.09840643995400034,
+            0.10333497617874159,
+            0.10341711844915394,
+            0.09931000492853623,
+            0.1016921307704945,
+            0.10308854936750451,
+            0.09750287497946443
+          ],
+          [
+            0.10432068342368983,
+            0.10045999671430918,
+            0.09939214719894858,
+            0.09840643995400034,
+            0.10029571217348447,
+            0.09610645638245441,
+            0.09980285855101036,
+            0.0977493017907015,
+            0.10374568753080335,
+            0.09972071628059799
+          ]
+        ]
+      }
+    ]
+  },
+  "dec29": {
+    "primary": {
+      "draws": 4,
+      "digits": 14,
+      "overlap": 3,
+      "rate": 0.21428571428571427,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_exact": 0.0022,
+      "expected_unordered_only": 0.0104,
+      "fixed_selection_null": {
+        "mean": 3.8426000000000005,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.8184901053722
+      },
+      "fixed_result_uniform_null": {
+        "mean": 3.5995999999999997,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.7711277192343998
+      }
+    },
+    "control": {
+      "draws": 4,
+      "digits": 14,
+      "overlap": 5,
+      "rate": 0.35714285714285715,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_exact": 0.0022,
+      "expected_unordered_only": 0.0104,
+      "fixed_selection_null": {
+        "mean": 3.8425999999999996,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.31867134729159996
+      },
+      "fixed_result_uniform_null": {
+        "mean": 3.5995999999999997,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.25976198579776
+      }
+    },
+    "frozen": {
+      "draws": 4,
+      "digits": 14,
+      "overlap": 2,
+      "rate": 0.14285714285714285,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_exact": 0.0022,
+      "expected_unordered_only": 0.0114,
+      "fixed_selection_null": {
+        "mean": 3.4538,
+        "central95": [
+          1,
+          6
+        ],
+        "upper_tail": 0.9185295157591901
+      },
+      "fixed_result_uniform_null": {
+        "mean": 3.5995999999999997,
+        "central95": [
+          1,
+          7
+        ],
+        "upper_tail": 0.9348124193587198
+      }
+    }
+  },
+  "prospective_protocol": {
+    "status": "pre-registered configuration only, no new pre-draw selection committed by this audit",
+    "start": "next eligible pre-draw run after this GitHub commit; never backfill; existing same-day cohort records remain authoritative",
+    "cohorts": [
+      "uniform-independent-v1 primary unchanged",
+      "original single independent random control unchanged",
+      "v004-frequency-challenger-v1 frozen Dec15 counts unchanged",
+      "v004-frequency-expanding-dec29-v2 provisional challenger (fixed counts through Dec29, alpha 10, lowest digit tie; all probabilities recorded; keep frozen until 100 distinct eligible prospective draws, no tuning)",
+      "uniform-panel-v1: 20 independent uniform control streams, one per game/session/draw each, generated using an audited PRNG with independent stream IDs, precommitted with seed and RNG specification; retain duplicate outcomes, never select best"
+    ],
+    "controls_reporting": "Aggregate mean, 2.5–97.5% empirical reference band for stream totals when comparable, exact conditional chance benchmarks and 100000 Monte Carlo pairs where feasible; never count 20 controls as 20 real draws; no pooling with original record or selecting best control. Display only aggregate panel metrics in chat; public timestamped repository records permitted.",
+    "primary_statistic": "Proper probability score: cumulative log likelihood ratio vs uniform for the two preregistered frequency challengers on each distinct eligible draw; sum across four strata, disclose per-stratum descriptively. Overlap, exact, unordered-only are descriptive secondary metrics. No promotion from partial overlap or the best control.",
+    "fixed_review": "100 unique eligible draw outcomes per challenger cohort; report insufficient sample if not reached. For repeated interim looks use nonnegative likelihood ratio e-process under fair independent uniform draws; familywise alpha .05 across two preregistered challengers using threshold e>=40 for either, no selection or new hypothesis in same family budget. At fixed review also report mean log-loss differences and uncertainty; require separately precommitted independent replication before any scientific claim. If additional model families added, explicitly allocate new alpha and new chronological holdout.",
+    "data_update": "V2 fixed counts through Dec29 for prospective cohort, not proof of benefit. Future expanding updates must be prospectively versioned and use only completed verified training results before predictions; do not alter this cohort or use its evaluation to select hyperparameters.",
+    "record_policy": "Write and read back on GitHub with actual commit time preceding draw; skip on timing/storage failure; first authoritative record per date/cohort; no duplicate daily checkpoint for same run; preserve old records and Dec16 fixed sets. Git history not immutable. Zero spending or wagering."
+  },
+  "cumulative_scope": "24 draws Dec24–29 only for primary/control paired cohort, 4 Dec29 frozen challenger scores. Earlier Dec16 fixed sets preserved elsewhere; not merged into this cohort. Missing Dec17–23 prospective provenance and original authenticated algorithm.",
+  "limitations": [
+    "No significant evidence of advantage; small actual sample; 100000 simulations are synthetic, not additional lottery draws.",
+    "No independent new chronological holdout test of V2 has occurred. Original algorithm remains unauthenticated. Dec16–28 extension independently cross-checked using secondary archives, not fully official reverified; if conflicting official results emerge, append correction and separately version model.",
+    "No new outputs generated in this checkpoint. Prospective panel and challenger scores begin only once stored and read back before drawing."
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0
+}
