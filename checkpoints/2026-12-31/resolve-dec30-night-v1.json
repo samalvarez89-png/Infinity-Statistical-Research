@@ -1,0 +1,309 @@
+{
+  "run_id": "ISR-DEC30-NIGHT-RESOLUTION-2026-12-31T14:05:21.746Z",
+  "date": "2026-12-31",
+  "utc": "2026-12-31T14:05:21.746Z",
+  "eastern": "2026-12-31T09:05:21.746-05:00",
+  "draw_date": "2026-12-30",
+  "model_version": "phaseII-verification-v1",
+  "predraw_commit": "53fbad6c4c0a3a84ae15bb459c2b4729ff459c3e",
+  "predraw_commit_utc": "2026-12-30T23:50:22Z",
+  "previous_checkpoint": "c59714689ba46dbb08d3c413d9ad80ed34843316",
+  "base_audit": "519e336644f1c225a8336224c63ff66f4741abe3",
+  "official_source": "https://www.valottery.com/checkmynumbers",
+  "results": {
+    "pick3_night": "144",
+    "pick4_night": "3719",
+    "pick3_fireball": 3,
+    "pick4_fireball": 3
+  },
+  "tests": [
+    "Verified completed results on official site, excluded Fireball",
+    "Read pinned predraw and audit, checked previous checkpoint had zero night scoring",
+    "Recomputed multiset, exact, unordered-only, exact conditional null distribution using enumeration and convolution for main cohorts",
+    "Scored 20 preregistered panel streams; no cherry-picking",
+    "Computed cumulative likelihood-ratio evidence using frozen probability tables"
+  ],
+  "rows": [
+    {
+      "date": "2026-12-30",
+      "game": 3,
+      "session": "night",
+      "result": "144",
+      "selection": "743",
+      "control": "783",
+      "challenger": "617",
+      "updated_challenger": "617",
+      "probability_log_lr": {
+        "frozen": -0.09488216284223486,
+        "updated": -0.09651434776620488
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "game": 4,
+      "session": "night",
+      "result": "3719",
+      "selection": "4433",
+      "control": "5755",
+      "challenger": "3220",
+      "updated_challenger": "3220",
+      "probability_log_lr": {
+        "frozen": -0.00935715857430506,
+        "updated": -0.008231289471858591
+      }
+    }
+  ],
+  "night": {
+    "primary": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 2,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.6054000000000002,
+      "chance_upper_tail": 0.5113472
+    },
+    "control": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 1,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.5567999999999997,
+      "chance_upper_tail": 0.8595071999999999
+    },
+    "frozen": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 2,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.8969999999999998,
+      "chance_upper_tail": 0.6325783999999999
+    },
+    "updated": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 2,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.8969999999999998,
+      "chance_upper_tail": 0.6325783999999999
+    }
+  },
+  "cumulative": {
+    "primary": {
+      "draws": 26,
+      "digits": 91,
+      "overlap": 27,
+      "exact": 0,
+      "unordered_only": 1,
+      "expected_overlap": 25.14699999999999,
+      "chance_upper_tail": 0.3563225059915857
+    },
+    "control": {
+      "draws": 26,
+      "digits": 91,
+      "overlap": 22,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 25.292799999999982,
+      "chance_upper_tail": 0.8447809363239881
+    },
+    "frozen": {
+      "draws": 6,
+      "digits": 21,
+      "overlap": 4,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 5.350800000000001,
+      "chance_upper_tail": 0.8499821186002728
+    },
+    "updated": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 2,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.8969999999999998,
+      "chance_upper_tail": 0.6325783999999999
+    }
+  },
+  "panel": {
+    "summary": {
+      "real_draws": 2,
+      "streams": 20,
+      "comparisons": 40,
+      "digits_per_stream": 7,
+      "total_overlap": 35,
+      "mean_overlap_per_stream": 1.75,
+      "mean_overlap_rate": 0.25,
+      "exact": 0,
+      "unordered_only": 0,
+      "histogram": [
+        3,
+        5,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_overlap_per_uniform_stream": 1.9455999999999993,
+      "fixed_result_null": [
+        0.0663552,
+        0.2793104,
+        0.3718756,
+        0.21563079999999998,
+        0.05890679999999999,
+        0.007515599999999999,
+        0.0003984,
+        0.0000072
+      ]
+    },
+    "stream_scores": [
+      {
+        "id": "panel-01",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-02",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-03",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-04",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-05",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-06",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-07",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-08",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-09",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-10",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-11",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-12",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-13",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-14",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-15",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-16",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-17",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-18",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-19",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-20",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      }
+    ]
+  },
+  "likelihood_ratio": {
+    "frozen": {
+      "draws": 6,
+      "log_e": -0.07105186489798992,
+      "e": 0.931413583204355
+    },
+    "updated": {
+      "draws": 2,
+      "log_e": -0.10474563723806347,
+      "e": 0.9005535607466245
+    },
+    "preregistered_threshold": 40
+  },
+  "missing": [
+    "Dec30 daytime record absent; not scored",
+    "No new retrospective validation or Monte Carlo simulations; exact conditional enumeration performed",
+    "Historical extension before Dec29 not fully official-source re-audited; original algorithm remains unauthenticated"
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0,
+  "notes": "Supersedes only pending Dec30 nighttime verification; deduplicate by date/game/session/model. Existing records unchanged. Panel streams share same two real draws and are not 40 new real observations."
+}
