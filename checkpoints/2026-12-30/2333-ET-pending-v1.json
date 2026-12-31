@@ -1,0 +1,55 @@
+{
+  "run_id": "ISR-2026-12-30-233335-ET",
+  "utc": "2026-12-31T04:33:35Z",
+  "eastern": "2026-12-30T23:33:35-05:00",
+  "timestamp_type": "scheduled run context",
+  "model_version": "verification-v1",
+  "sources": [
+    "https://www.valottery.com/en",
+    "https://vl-cmsprd-594330-cd.azurewebsites.net/checkmynumbers",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "audit_commit": "519e336644f1c225a8336224c63ff66f4741abe3",
+  "predraw_commit": "53fbad6c4c0a3a84ae15bb459c2b4729ff459c3e",
+  "tests": [
+    "Read pinned audit and night record",
+    "Checked official and secondary results; Dec30 night absent in retrieved pages"
+  ],
+  "eligible_new_draws_scored": 0,
+  "cumulative": {
+    "primary": {
+      "draws": 24,
+      "overlap": 25,
+      "digits": 84,
+      "exact": 0,
+      "unordered_only": 1
+    },
+    "control": {
+      "draws": 24,
+      "overlap": 21,
+      "digits": 84,
+      "exact": 0,
+      "unordered_only": 0
+    },
+    "frozen": {
+      "draws": 4,
+      "overlap": 2,
+      "digits": 14,
+      "exact": 0,
+      "unordered_only": 0
+    },
+    "updated": {
+      "draws": 0
+    },
+    "panel": {
+      "draws": 0
+    }
+  },
+  "missing": [
+    "Dec30 night official results; retry next run",
+    "Dec30 daytime predraw absent; no backfill",
+    "No new retrospective or simulation runs; source matrices not reread"
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0
+}
