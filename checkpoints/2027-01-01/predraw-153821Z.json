@@ -1,0 +1,341 @@
+{
+  "run_id": "ISR-2027-01-01-2027-01-01T15:37:08.083Z-checkpoint",
+  "date": "2027-01-01",
+  "utc": "2027-01-01T15:38:21.312Z",
+  "eastern": "2027-01-01T10:38:21.312-05:00",
+  "model_version": [
+    "uniform-independent-v1",
+    "uniform-independent-v1 single control",
+    "v004-frequency-challenger-v1",
+    "v004-frequency-expanding-dec29-v2",
+    "uniform-panel-v1"
+  ],
+  "predraw_path": "predraw/2027-01-01/phaseII-153708Z.json",
+  "predraw_commit": "72e5b57c787d4480d7b2e45a280a30eef90291eb",
+  "predraw_commit_utc": "2027-01-01T15:37:35Z",
+  "predraw_exact_readback_verified": true,
+  "verified_before_both_draws": true,
+  "protocol_commit": "519e336644f1c225a8336224c63ff66f4741abe3",
+  "prior_checkpoint": "7d6db56aadeb3ce7f781ca91956344641adbbd5f",
+  "partial_overlap_audit": "8e1de0de62933f42dc7baf96b74d0d2c7f51a674",
+  "provenance": {
+    "frozen": "Pinned Dec29 record ae3634e0d8cfcaa190d3ad82ee5916eb119887f9, digit probability matrices from user-provided historical source through Dec15; original generator not authenticated",
+    "matrix_sha256": "3f313b9abf8d2b9e610d1f0c6bdef4e4ef5a924e1b84158306cc1426f2595831",
+    "text_sha256": "6ffac12fed37a0c75cb961f33c759674efb8fbaf3f22b14d234c45d81bd2975e",
+    "updated": "Pinned Dec30 audit counts through Dec29; Dec16–28 extension cross-checked in two secondary archives, not fully officially re-audited; frozen for 100 eligible draws",
+    "no_retraining": true
+  },
+  "tests_executed": [
+    "Re-read all four pinned historical source/audit records",
+    "Checked recent GitHub commits twice, latest Dec31; no prior January 1 commit found",
+    "Official draw schedule verified before both draw cutoffs",
+    "Generated 8 primary/control and 80 panel stream outputs with recorded independent PCG64 seeds; regenerated each with its seed to verify reproducibility",
+    "Recomputed both frequency argmax selections from pinned probabilities, low digit tie, no data update",
+    "Verified each frequency vector sums to one and 88 seeds unique",
+    "Enumerated exact conditional overlap distributions across all 1000 or 10000 possible outcomes for each of four visible cohorts per game/session",
+    "Exact byte-for-byte readback from pre-draw commit; connector commit creation timestamp before both drawings",
+    "100000 Monte Carlo synthetic four-draw replicates, 400000 synthetic outcomes shared across all models and 20 control streams; no real results or new hypotheses used"
+  ],
+  "null_calibration": {
+    "simulation_seed": "254071740261974535050403112432623580516",
+    "rng": "numpy PCG64 numpy 2.3.5",
+    "replicates": 100000,
+    "synthetic_draws": 400000,
+    "real_draws": 0,
+    "common_synthetic_outcomes_for_all_cohorts": true,
+    "fixed_selections": true,
+    "models": {
+      "selection": {
+        "mean": 3.79571,
+        "sd": 1.4989389794386698,
+        "reference_band_95_percent": [
+          1,
+          7
+        ],
+        "exact_conditional_expected_overlap": 3.794,
+        "simulated_exact_matches_across_400000_synthetic_draws": 231,
+        "simulated_full_multiset_matches_across_400000_synthetic_draws": 1407
+      },
+      "control": {
+        "mean": 4.0921,
+        "sd": 1.4957339209229767,
+        "reference_band_95_percent": [
+          1,
+          7
+        ],
+        "exact_conditional_expected_overlap": 4.0855999999999995,
+        "simulated_exact_matches_across_400000_synthetic_draws": 231,
+        "simulated_full_multiset_matches_across_400000_synthetic_draws": 1565
+      },
+      "challenger": {
+        "mean": 3.44954,
+        "sd": 1.4523480579905133,
+        "reference_band_95_percent": [
+          1,
+          6
+        ],
+        "exact_conditional_expected_overlap": 3.4537999999999998,
+        "simulated_exact_matches_across_400000_synthetic_draws": 214,
+        "simulated_full_multiset_matches_across_400000_synthetic_draws": 1277
+      },
+      "updated_challenger": {
+        "mean": 3.44954,
+        "sd": 1.4523480579905133,
+        "reference_band_95_percent": [
+          1,
+          6
+        ],
+        "exact_conditional_expected_overlap": 3.4537999999999998,
+        "simulated_exact_matches_across_400000_synthetic_draws": 214,
+        "simulated_full_multiset_matches_across_400000_synthetic_draws": 1277
+      }
+    },
+    "panel_mean_across_20_fixed_streams": {
+      "mean": 3.8425135,
+      "sd": 0.4409018839407047,
+      "reference_band_95_percent": [
+        2.95,
+        4.7
+      ]
+    },
+    "paired_primary_minus_single_control": {
+      "mean": -0.29639,
+      "sd": 1.9407783578003805,
+      "reference_band_95_percent": [
+        -4,
+        3
+      ]
+    },
+    "note": "Null calibration only; no actual Jan1 results used; not predictive evidence, no model selection or hypothesis testing."
+  },
+  "cumulative_before_results": {
+    "primary": {
+      "draws": 26,
+      "digits": 91,
+      "overlap": 27,
+      "exact": 0,
+      "unordered_only": 1,
+      "expected_overlap": 25.14699999999999,
+      "chance_upper_tail": 0.3563225059915857
+    },
+    "control": {
+      "draws": 26,
+      "digits": 91,
+      "overlap": 22,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 25.292799999999982,
+      "chance_upper_tail": 0.8447809363239881
+    },
+    "frozen": {
+      "draws": 6,
+      "digits": 21,
+      "overlap": 4,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 5.350800000000001,
+      "chance_upper_tail": 0.8499821186002728
+    },
+    "updated": {
+      "draws": 2,
+      "digits": 7,
+      "overlap": 2,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 1.8969999999999998,
+      "chance_upper_tail": 0.6325783999999999
+    }
+  },
+  "panel_before_results": {
+    "summary": {
+      "real_draws": 2,
+      "streams": 20,
+      "comparisons": 40,
+      "digits_per_stream": 7,
+      "total_overlap": 35,
+      "mean_overlap_per_stream": 1.75,
+      "mean_overlap_rate": 0.25,
+      "exact": 0,
+      "unordered_only": 0,
+      "histogram": [
+        3,
+        5,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_overlap_per_uniform_stream": 1.9455999999999993,
+      "fixed_result_null": [
+        0.0663552,
+        0.2793104,
+        0.3718756,
+        0.21563079999999998,
+        0.05890679999999999,
+        0.007515599999999999,
+        0.0003984,
+        0.0000072
+      ]
+    },
+    "stream_scores": [
+      {
+        "id": "panel-01",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-02",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-03",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-04",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-05",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-06",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-07",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-08",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-09",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-10",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-11",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-12",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-13",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-14",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-15",
+        "overlap": 1,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-16",
+        "overlap": 0,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-17",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-18",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-19",
+        "overlap": 3,
+        "exact": 0,
+        "unordered_only": 0
+      },
+      {
+        "id": "panel-20",
+        "overlap": 2,
+        "exact": 0,
+        "unordered_only": 0
+      }
+    ]
+  },
+  "likelihood_ratio_before_results": {
+    "frozen": {
+      "draws": 6,
+      "log_e": -0.07105186489798992,
+      "e": 0.931413583204355
+    },
+    "updated": {
+      "draws": 2,
+      "log_e": -0.10474563723806347,
+      "e": 0.9005535607466245
+    },
+    "preregistered_threshold": 40
+  },
+  "actual_draws_newly_scored": 0,
+  "dec31_official_results": {
+    "day_pick3": "703",
+    "night_pick3": "133",
+    "day_pick4": "7522",
+    "night_pick4": "2055",
+    "source": "https://www.valottery.com/lotteryonline",
+    "scoring": "No qualifying pre-draw record found; no backfill, do not score."
+  },
+  "pending": [
+    "Jan 1 official daytime and nighttime draws, score only existing pinned pre-draw record at scheduled verification runs."
+  ],
+  "missing": [
+    "Dec31 pre-draw checkpoint missing; Dec31 not scored.",
+    "Raw historical source files not reread, no fresh retrospective fits or training extension verified."
+  ],
+  "limitations": [
+    "Original December 16 source algorithm not authenticated. Frozen and updated frequency challengers currently have identical argmax outputs; separate probability models.",
+    "No demonstrated predictive advantage. Prospective protocol only, not betting advice.",
+    "Git history is not inherently immutable."
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0
+}
