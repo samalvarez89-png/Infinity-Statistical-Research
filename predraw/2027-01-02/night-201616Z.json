@@ -1,0 +1,530 @@
+{
+  "run_id": "ISR-2027-01-02-NIGHT-2027-01-02T20:16:16.607Z",
+  "date": "2027-01-02",
+  "utc": "2027-01-02T20:16:16.607Z",
+  "eastern": "2027-01-02T15:16:16.607-05:00",
+  "draw_scheduled_et": "2027-01-02T23:00:00-05:00",
+  "draw_scheduled_utc": "2027-01-03T04:00:00Z",
+  "draw_time_source": [
+    "https://www.valottery.com/data/draw-games/pick-3",
+    "https://www.valottery.com/data/draw-games/pick-4",
+    "https://www.lotterypost.com/results/va"
+  ],
+  "model_version": "uniform-independent-v1",
+  "control_version": "uniform-independent-v1 single control",
+  "challenger_model": "v004-frequency-challenger-v1",
+  "updated_model": "v004-frequency-expanding-dec29-v2",
+  "panel_model": "uniform-panel-v1",
+  "protocol_commit": "519e336644f1c225a8336224c63ff66f4741abe3",
+  "previous_checkpoint": "6201e2ad3d520173151eb41bb10e880788505915",
+  "partial_overlap_audit": "8e1de0de62933f42dc7baf96b74d0d2c7f51a674",
+  "data_provenance": {
+    "frozen": "Pinned Dec29 record ae3634e0d8cfcaa190d3ad82ee5916eb119887f9, digit probability matrices from user-provided historical source through Dec15; original generator not authenticated",
+    "matrix_sha256": "3f313b9abf8d2b9e610d1f0c6bdef4e4ef5a924e1b84158306cc1426f2595831",
+    "text_sha256": "6ffac12fed37a0c75cb961f33c759674efb8fbaf3f22b14d234c45d81bd2975e",
+    "updated": "Pinned Dec30 audit counts through Dec29; Dec16–28 extension cross-checked in two secondary archives, not fully officially re-audited; frozen for 100 eligible draws",
+    "no_retraining": true
+  },
+  "random_method": {
+    "numpy": "2.3.5",
+    "algorithm": "PCG64 independent 128-bit OS random seeds per game/session and stream",
+    "reproduce": "Python: str(int(np.random.Generator(np.random.PCG64(int(seed))).integers(0,10**game))).zfill(game)",
+    "unique_seeds_verified": 44,
+    "primary_and_control": "one independent uniform draw each; 20 panel streams; retain duplicates"
+  },
+  "selections": [
+    {
+      "game": 3,
+      "session": "night",
+      "selection": "176",
+      "control": "389",
+      "challenger": "617",
+      "updated_challenger": "617",
+      "frozen_digit_probabilities": [
+        [
+          0.09647898247246782,
+          0.09717698154180239,
+          0.10113230960136498,
+          0.09803009151543353,
+          0.10074453234062354,
+          0.10245075228788583,
+          0.10524274856522413,
+          0.09694431518535752,
+          0.10307119590507213,
+          0.09872809058476811
+        ],
+        [
+          0.10198541957499613,
+          0.10252830774003413,
+          0.09950364510625097,
+          0.09803009151543353,
+          0.09803009151543353,
+          0.10082208779277183,
+          0.09609120521172639,
+          0.10051186598417869,
+          0.10035675507988212,
+          0.1021405304792927
+        ],
+        [
+          0.0988056460369164,
+          0.10105475414921669,
+          0.10167519776640298,
+          0.10307119590507213,
+          0.0954707615945401,
+          0.09756475880254382,
+          0.10144253140995813,
+          0.10338141771366527,
+          0.10027919962773384,
+          0.09725453699395067
+        ]
+      ],
+      "updated_digit_probabilities": [
+        [
+          0.09645181282925318,
+          0.09707158351409978,
+          0.10117756430120856,
+          0.09807871087697552,
+          0.1007127362875736,
+          0.10233963433529594,
+          0.10528354508831732,
+          0.09699411217849396,
+          0.1031143476913542,
+          0.09877595289742795
+        ],
+        [
+          0.10210722032847847,
+          0.10249457700650759,
+          0.09939572358227455,
+          0.09800123954136969,
+          0.09792376820576387,
+          0.1007127362875736,
+          0.09606445615122405,
+          0.10055779361636194,
+          0.10048032228075612,
+          0.10226216299969011
+        ],
+        [
+          0.09869848156182212,
+          0.1010226216299969,
+          0.10187480632166099,
+          0.1031143476913542,
+          0.09552215680198327,
+          0.09753641152773473,
+          0.1013325069724202,
+          0.1034242330337775,
+          0.10032537960954446,
+          0.09714905484970561
+        ]
+      ],
+      "rng_streams": {
+        "primary": {
+          "seed": "241234002368789183365010285983694933890",
+          "selection": "176"
+        },
+        "control": {
+          "seed": "98857887217213671267199121480423187533",
+          "selection": "389"
+        },
+        "panel-01": {
+          "seed": "248785469390496050839159802110883920917",
+          "selection": "279"
+        },
+        "panel-02": {
+          "seed": "251080776610008820909011685566579340796",
+          "selection": "534"
+        },
+        "panel-03": {
+          "seed": "14652501863161443108455264820544504423",
+          "selection": "838"
+        },
+        "panel-04": {
+          "seed": "269459453077752521791366783834404352653",
+          "selection": "053"
+        },
+        "panel-05": {
+          "seed": "262897717872782645966311774535340900173",
+          "selection": "415"
+        },
+        "panel-06": {
+          "seed": "180630746603434145294284841264651417852",
+          "selection": "890"
+        },
+        "panel-07": {
+          "seed": "166332460465761461641515596800124391548",
+          "selection": "659"
+        },
+        "panel-08": {
+          "seed": "220811271736990818530583482136031499392",
+          "selection": "293"
+        },
+        "panel-09": {
+          "seed": "337657883775826025427020960223993798940",
+          "selection": "376"
+        },
+        "panel-10": {
+          "seed": "102020236419741028104989576695744859466",
+          "selection": "360"
+        },
+        "panel-11": {
+          "seed": "263644794770239043472479062952646897868",
+          "selection": "525"
+        },
+        "panel-12": {
+          "seed": "313805227284524164046594912996590613541",
+          "selection": "121"
+        },
+        "panel-13": {
+          "seed": "118073867838455799112555811696197283047",
+          "selection": "908"
+        },
+        "panel-14": {
+          "seed": "188914228824922117527460920607297395149",
+          "selection": "206"
+        },
+        "panel-15": {
+          "seed": "161703589036991786584690701858574808952",
+          "selection": "849"
+        },
+        "panel-16": {
+          "seed": "202269072670350581543125958848110341460",
+          "selection": "744"
+        },
+        "panel-17": {
+          "seed": "226744756500573033706222199813126453806",
+          "selection": "348"
+        },
+        "panel-18": {
+          "seed": "298651957018109826026824178108944364573",
+          "selection": "124"
+        },
+        "panel-19": {
+          "seed": "91736409317155568771674688600940405124",
+          "selection": "077"
+        },
+        "panel-20": {
+          "seed": "131825965744793405110243075043216938268",
+          "selection": "018"
+        }
+      },
+      "conditional_null": {
+        "selection": {
+          "overlap_counts": [
+            343,
+            507,
+            144,
+            6
+          ],
+          "denominator": 1000,
+          "expected_overlap": 0.813,
+          "exact_chance": 0.001,
+          "unordered_only_chance": 0.005
+        },
+        "control": {
+          "overlap_counts": [
+            343,
+            507,
+            144,
+            6
+          ],
+          "denominator": 1000,
+          "expected_overlap": 0.813,
+          "exact_chance": 0.001,
+          "unordered_only_chance": 0.005
+        },
+        "challenger": {
+          "overlap_counts": [
+            343,
+            507,
+            144,
+            6
+          ],
+          "denominator": 1000,
+          "expected_overlap": 0.813,
+          "exact_chance": 0.001,
+          "unordered_only_chance": 0.005
+        },
+        "updated_challenger": {
+          "overlap_counts": [
+            343,
+            507,
+            144,
+            6
+          ],
+          "denominator": 1000,
+          "expected_overlap": 0.813,
+          "exact_chance": 0.001,
+          "unordered_only_chance": 0.005
+        }
+      }
+    },
+    {
+      "game": 4,
+      "session": "night",
+      "selection": "3817",
+      "control": "5249",
+      "challenger": "3220",
+      "updated_challenger": "3220",
+      "frozen_digit_probabilities": [
+        [
+          0.10008223684210527,
+          0.1,
+          0.09720394736842106,
+          0.10444078947368421,
+          0.09786184210526316,
+          0.10230263157894737,
+          0.10279605263157894,
+          0.1006578947368421,
+          0.09407894736842105,
+          0.10057565789473684
+        ],
+        [
+          0.09925986842105264,
+          0.09884868421052631,
+          0.10452302631578947,
+          0.10016447368421053,
+          0.1015625,
+          0.09958881578947368,
+          0.09671052631578947,
+          0.09942434210526316,
+          0.10148026315789474,
+          0.0984375
+        ],
+        [
+          0.09177631578947368,
+          0.09564144736842105,
+          0.10575657894736842,
+          0.0984375,
+          0.10328947368421053,
+          0.10337171052631579,
+          0.09942434210526316,
+          0.10172697368421052,
+          0.103125,
+          0.09745065789473684
+        ],
+        [
+          0.1040296052631579,
+          0.10057565789473684,
+          0.09950657894736842,
+          0.0984375,
+          0.10032894736842106,
+          0.0959703947368421,
+          0.09983552631578947,
+          0.09786184210526316,
+          0.10370065789473684,
+          0.09975328947368421
+        ]
+      ],
+      "updated_digit_probabilities": [
+        [
+          0.10021356990307212,
+          0.10013142763265977,
+          0.09733859043863972,
+          0.10456711023492689,
+          0.0977493017907015,
+          0.10218498439296862,
+          0.1027599802858551,
+          0.10054213898472154,
+          0.0939707573517332,
+          0.10054213898472154
+        ],
+        [
+          0.09931000492853623,
+          0.0988171513060621,
+          0.10456711023492689,
+          0.10013142763265977,
+          0.10152784622966979,
+          0.09955643173977329,
+          0.0968457368161656,
+          0.09939214719894858,
+          0.10136356168884508,
+          0.09848858222441269
+        ],
+        [
+          0.09175291605059964,
+          0.09569574503039265,
+          0.1057992442911122,
+          0.09840643995400034,
+          0.10333497617874159,
+          0.10341711844915394,
+          0.09931000492853623,
+          0.1016921307704945,
+          0.10308854936750451,
+          0.09750287497946443
+        ],
+        [
+          0.10432068342368983,
+          0.10045999671430918,
+          0.09939214719894858,
+          0.09840643995400034,
+          0.10029571217348447,
+          0.09610645638245441,
+          0.09980285855101036,
+          0.0977493017907015,
+          0.10374568753080335,
+          0.09972071628059799
+        ]
+      ],
+      "rng_streams": {
+        "primary": {
+          "seed": "198361325562760304761607776988305167817",
+          "selection": "3817"
+        },
+        "control": {
+          "seed": "307832736869997967806173222068811058145",
+          "selection": "5249"
+        },
+        "panel-01": {
+          "seed": "81475436231638943943040510494381394995",
+          "selection": "8876"
+        },
+        "panel-02": {
+          "seed": "140677896028178595934203020047121031245",
+          "selection": "1127"
+        },
+        "panel-03": {
+          "seed": "150691483367367313057761559119864338036",
+          "selection": "4211"
+        },
+        "panel-04": {
+          "seed": "149795881296617398493030515582246234362",
+          "selection": "6679"
+        },
+        "panel-05": {
+          "seed": "150298156791369986709976094416467655833",
+          "selection": "8481"
+        },
+        "panel-06": {
+          "seed": "62938008604933259215477070908702201425",
+          "selection": "0392"
+        },
+        "panel-07": {
+          "seed": "16284515365430000855232536637408033724",
+          "selection": "5718"
+        },
+        "panel-08": {
+          "seed": "26759359537663702875387533947550479520",
+          "selection": "1437"
+        },
+        "panel-09": {
+          "seed": "184822240507005865127504695321317964641",
+          "selection": "8412"
+        },
+        "panel-10": {
+          "seed": "90479310717773134582950757764609395881",
+          "selection": "2792"
+        },
+        "panel-11": {
+          "seed": "55477074308088439827800647481593422074",
+          "selection": "3937"
+        },
+        "panel-12": {
+          "seed": "60535146436616401062669569192493393002",
+          "selection": "1650"
+        },
+        "panel-13": {
+          "seed": "138119859947278101005989622640238557010",
+          "selection": "0854"
+        },
+        "panel-14": {
+          "seed": "214713660359880344591322367384333048821",
+          "selection": "8704"
+        },
+        "panel-15": {
+          "seed": "155307417638376148088389033762885635138",
+          "selection": "2893"
+        },
+        "panel-16": {
+          "seed": "71175249430419652005668876429138510906",
+          "selection": "1921"
+        },
+        "panel-17": {
+          "seed": "233479909585801625538863580525834516415",
+          "selection": "3352"
+        },
+        "panel-18": {
+          "seed": "106503325430260993174225434406342435379",
+          "selection": "9218"
+        },
+        "panel-19": {
+          "seed": "24588156855747025408427712294345029386",
+          "selection": "9586"
+        },
+        "panel-20": {
+          "seed": "221423646858661633145415731897044214833",
+          "selection": "7648"
+        }
+      },
+      "conditional_null": {
+        "selection": {
+          "overlap_counts": [
+            1296,
+            4420,
+            3540,
+            720,
+            24
+          ],
+          "denominator": 10000,
+          "expected_overlap": 1.3756,
+          "exact_chance": 0.0001,
+          "unordered_only_chance": 0.0023
+        },
+        "control": {
+          "overlap_counts": [
+            1296,
+            4420,
+            3540,
+            720,
+            24
+          ],
+          "denominator": 10000,
+          "expected_overlap": 1.3756,
+          "exact_chance": 0.0001,
+          "unordered_only_chance": 0.0023
+        },
+        "challenger": {
+          "overlap_counts": [
+            2401,
+            4762,
+            2445,
+            380,
+            12
+          ],
+          "denominator": 10000,
+          "expected_overlap": 1.084,
+          "exact_chance": 0.0001,
+          "unordered_only_chance": 0.0011
+        },
+        "updated_challenger": {
+          "overlap_counts": [
+            2401,
+            4762,
+            2445,
+            380,
+            12
+          ],
+          "denominator": 10000,
+          "expected_overlap": 1.084,
+          "exact_chance": 0.0001,
+          "unordered_only_chance": 0.0011
+        }
+      }
+    }
+  ],
+  "tests_executed": [
+    "Read locked protocol, prior probability matrices, latest Jan1 scoring checkpoint and exploratory partial-overlap audit",
+    "Checked recent GitHub commits twice; no Jan2 pre-draw record, daytime window passed, skip daytime without backfill",
+    "Verified nightly draw schedule; generated independent random outputs and exact seeded reproduction and unique seed checks; reconstructed both unchanged challenger argmax outputs",
+    "Enumerated exact chance distributions for all visible cohorts on both eligible night drawings"
+  ],
+  "missing": [
+    "No eligible Jan2 daytime selections found; no daytime scoring regardless of results. Retrieved official and secondary search sources still display Jan1 results.",
+    "Raw historical source not reread; no new retrospective training or hypothesis tests."
+  ],
+  "limitations": [
+    "Original December 16 source algorithm not authenticated. Frozen and updated frequency challengers currently have identical argmax outputs; separate probability models.",
+    "No demonstrated predictive advantage. Prospective protocol only, not betting advice.",
+    "Git history is not inherently immutable."
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0
+}
