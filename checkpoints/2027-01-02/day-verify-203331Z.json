@@ -1,0 +1,119 @@
+{
+  "run_id": "ISR-2027-01-02-DAY-VERIFY-203331Z",
+  "date": "2027-01-02",
+  "utc": "2027-01-02T20:33:31Z",
+  "eastern": "2027-01-02T15:33:31-05:00",
+  "model_version": [
+    "uniform-independent-v1",
+    "uniform-independent-v1 single control",
+    "v004-frequency-challenger-v1",
+    "v004-frequency-expanding-dec29-v2",
+    "uniform-panel-v1"
+  ],
+  "predraw_commit": "469497983e0734b498c81bc2ba85f422f9ad173b",
+  "predraw_path": "predraw/2027-01-02/night-201616Z.json",
+  "predraw_commit_utc": "2027-01-02T20:16:34Z",
+  "predraw_exact_readback_verified": true,
+  "previous_checkpoint": "0b9ad42c67ea682a17bb2963233a226c605b5271",
+  "protocol_commit": "519e336644f1c225a8336224c63ff66f4741abe3",
+  "provenance": {
+    "frozen": "Pinned Dec29 record ae3634e0d8cfcaa190d3ad82ee5916eb119887f9, digit probability matrices from user-provided historical source through Dec15; original generator not authenticated",
+    "matrix_sha256": "3f313b9abf8d2b9e610d1f0c6bdef4e4ef5a924e1b84158306cc1426f2595831",
+    "text_sha256": "6ffac12fed37a0c75cb961f33c759674efb8fbaf3f22b14d234c45d81bd2975e",
+    "updated": "Pinned Dec30 audit counts through Dec29; Dec16–28 extension cross-checked in two secondary archives, not fully officially re-audited; frozen for 100 eligible draws",
+    "no_retraining": true
+  },
+  "tests_executed": [
+    "Read pinned Dec30 control audit, Dec31 resolution and exploratory audit, and Jan2 checkpoint",
+    "Verified official Jan2 daytime results; no eligible daytime precommit per prior checkpoint; no scoring or backfill"
+  ],
+  "cumulative_before_new_results": {
+    "primary": {
+      "draws": 30,
+      "digits": 105,
+      "overlap": 29,
+      "exact": 0,
+      "unordered_only": 1,
+      "expected_overlap": 28.941000000000006,
+      "chance_upper_tail": 0.5388942632159913
+    },
+    "control": {
+      "draws": 30,
+      "digits": 105,
+      "overlap": 26,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 29.3784,
+      "chance_upper_tail": 0.8318921661673633
+    },
+    "frozen": {
+      "draws": 10,
+      "digits": 35,
+      "overlap": 9,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 8.804599999999997,
+      "chance_upper_tail": 0.5435960209009938
+    },
+    "updated": {
+      "draws": 6,
+      "digits": 21,
+      "overlap": 7,
+      "exact": 0,
+      "unordered_only": 0,
+      "expected_overlap": 5.350800000000001,
+      "chance_upper_tail": 0.2553632317563851
+    }
+  },
+  "panel_before_results": {
+    "real_draws": 6,
+    "streams": 20,
+    "comparisons": 120,
+    "digits_per_stream": 21,
+    "total_overlap": 124,
+    "mean_overlap_per_stream": 6.2,
+    "mean_overlap_rate": 0.29523809523809524,
+    "empirical_reference_band_95_percent": [
+      3,
+      10.524999999999999
+    ],
+    "exact": 0,
+    "unordered_only": 0
+  },
+  "likelihood_ratio_before_results": {
+    "preregistered_threshold": 40,
+    "frozen": {
+      "draws": 10,
+      "log_e": -0.042185409694787845,
+      "e": 0.9586920132995245
+    },
+    "updated": {
+      "draws": 6,
+      "log_e": -0.07512502289036538,
+      "e": 0.927627504406723
+    }
+  },
+  "actual_draws_newly_scored": 0,
+  "new_monte_carlo_replicates": 0,
+  "missing": [
+    "No eligible daytime precommit",
+    "Historical source not reread; no new Phase II tests or simulations"
+  ],
+  "pending": [
+    "Jan2 night verification"
+  ],
+  "spending_usd": 0,
+  "wagering_usd": 0,
+  "limitations": [
+    "Original December 16 source algorithm not authenticated. Frozen and updated frequency challengers currently have identical argmax outputs; separate probability models.",
+    "No demonstrated predictive advantage. Prospective protocol only, not betting advice.",
+    "Git history is not inherently immutable."
+  ],
+  "official_day_results": {
+    "pick3": "549",
+    "pick3_fireball": 2,
+    "pick4": "5834",
+    "pick4_fireball": 8,
+    "source": "https://www.valottery.com/"
+  }
+}
